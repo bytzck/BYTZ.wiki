@@ -10,5 +10,5 @@ Buld dependecies<br>
 
 Build bytz<br>
 `./autogen.sh`  
-`./configure prefix="`pwd`"/<host type>/depends`  
+```./configure prefix=`pwd`/<host type>/depends```  
 `make -j <number of cpus>`
