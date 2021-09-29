@@ -2,9 +2,9 @@
 
 **Builds**
 
-[HOW TO: Compile the Bytz daemon from source](HOW-TO:-Compile-Bytz-daemon-from-source)
+[HOW TO: Compile the Bytz daemon from source](HOW-TO-Compile-Bytz-daemon-from-source)
 
-[HOW TO: Compile the Bytz Qt wallet on Ubuntu](HOW-TO:-Compile-Bytz-Qt-wallet-on-Ubuntu)
+[HOW TO: Compile the Bytz Qt wallet on Ubuntu](HOW-TO-Compile-Bytz-Qt-wallet-on-Ubuntu)
 
 **Bytz Guardian Validator Nodes**
 
