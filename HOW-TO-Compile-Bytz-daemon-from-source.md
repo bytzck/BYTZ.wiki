@@ -35,22 +35,22 @@ pkg_add python # (select highest version, e.g. 3.5)
 Building
 --------
 
-###Clone Bytz:
+### Clone Bytz:
 ```bash
 $ git clone https://github.com/bytzcurrency/BYTZ.git
 ```
 
-###Change to bytz directory:
+### Change to bytz directory:
 ```bash
 $ cd bytz
 ```
 
-###Build dependecies:
+### Build dependecies:
 ```bash
 $ make -C depends -j <number of cpus>
 ```
 
-###Build Bytz:
+### Build Bytz:
 ```bash
 $ ./autogen.sh
 $ ./configure prefix=<location of depends as compiled above>
