@@ -16,12 +16,12 @@ $ sudo dnf install gcc-c++ libtool make autoconf automake python3 libstdc++-stat
 
 ##### Arch Linux:
 ```bash
-$ pacman -S base-devel python3 git
+$ sudo pacman -S base-devel python3 git
 ```
 
 ##### Alpine Linux:
 ```bash
-$ sudo apk --update --no-cache add autoconf automake curl g++ gcc libexecinfo-dev libexecinfo-static libtool make perl pkgconfig python3 patch linux-headers git
+# apk --update --no-cache add autoconf automake curl g++ gcc libexecinfo-dev libexecinfo-static libtool make perl pkgconfig python3 patch linux-headers git
 ```
 
 ##### FreeBSD/OpenBSD:
@@ -47,12 +47,12 @@ $ cd bytz
 
 ###Buld dependecies
 ```bash
-$ make -C depends -j <number of cpus>
+$ make -C depends -j <number of cpus +1>
 ```
 
 ###Build bytz
 ```bash
 $ ./autogen.sh
 $ ./configure prefix=<location of depends as compiled above>
-$ make -j <number of cpus>
+$ make -j <number of cpus +1>
 ```
