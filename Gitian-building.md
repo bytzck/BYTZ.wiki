@@ -45,10 +45,10 @@ Please refer to the following documents to set up the operating systems and Giti
 
 |                                    | Debian/Ubuntu                                                                              | Fedora                                                                                |
 | ---------------------------------: | :----------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ |
-| Setup virtual machine (Virtualbox) | [Create Debian 8 VirtualBox](gitian-building-create-vm-debian.md)        | [Create Fedora VirtualBox](gitian-building-create-vm-fedora.md)     |
-| Setup virtual machine (VMWare)     | [Create Debian 8 VMWare](gitian-building-create-vm-debian-vmware.md)     | [Create Fedora VMWare](gitian-building-create-vm-fedora-vmware.md)  |
-| Setup Gitian                       | [Setup Gitian on Debian 8 (build for bionic)](gitian-building-setup-gitian-debian.md)       | [Setup Gitian on Fedora](gitian-building-setup-gitian-fedora.md)    |
-|                                    | [Setup Gitian on Ubuntu 18.04.1 (build for bionic)](gitian-building-setup-gitian-ubuntu.md) |                                                                                       |
+| Setup virtual machine (Virtualbox) | [Create Debian 8 VirtualBox](./gitian-building/gitian-building-create-vm-debian.md)        | [Create Fedora VirtualBox](./gitian-building/gitian-building-create-vm-fedora.md)     |
+| Setup virtual machine (VMWare)     | [Create Debian 8 VMWare](./gitian-building/gitian-building-create-vm-debian-vmware.md)     | [Create Fedora VMWare](./gitian-building/gitian-building-create-vm-fedora-vmware.md)  |
+| Setup Gitian                       | [Setup Gitian on Debian 8 (build for bionic)](./gitian-building/gitian-building-setup-gitian-debian.md)       | [Setup Gitian on Fedora](./gitian-building/gitian-building-setup-gitian-fedora.md)    |
+|                                    | [Setup Gitian on Ubuntu 18.04.1 (build for bionic)](./gitian-building/gitian-building-setup-gitian-ubuntu.md) |                                                                                       |
 
 ## Getting and building the inputs
 
