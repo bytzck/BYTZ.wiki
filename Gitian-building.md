@@ -1,8 +1,3 @@
-
-gitian building
- 
-    
-Edit mode:  
 Gitian building
 ================
 
