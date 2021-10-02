@@ -28,3 +28,5 @@ Create Debian VM using VMWare
 ![setup12](vmware-wizard-debian/wizard12.png)<br>
 * <br>
 ![setup13](vmware-wizard-debian/wizard13.png)<br>
+* <br>
+![wizard finish](vmware-wizard-debian/wizard_finish.png)<br>
