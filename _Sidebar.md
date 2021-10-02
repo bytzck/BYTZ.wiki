@@ -62,9 +62,11 @@
 **Gitian**<br><br>
 [Gitian Building](Gitian-building)<br><br>
 [Create VM - Debian](Gitian-building-create-VM-Debian)<br><br>
-[Create Debian - VMware](Gitian-building-create-Debian-VMware)<br><br>
+[Create Debian VMWare](gitian-building-create-vm-debian-vmware)<br><br>
 [Create VM - Fedora](Gitian-building-create-VM-Fedora)<br><br>
+[Create Fedora - VMWare](gitian-building-create-vm-fedora-vmware)<br><br>
 [Setup Gitian - Debian](Gitian-building-setup-Gitian-Debian)<br><br>
+[Setup Gitian - Debian - VMWare](Gitian-building-setup-Gitian-Debian-VMware)<br><br>
 [Setup Gitian - Debian - Google Console](Gitian-building-setup-Gitian-Debian-Google-Console)<br><br>
 [Setup Gitian - Debian - Google Console - Create instance template](Gitian-building-setup-Gitian-Debian-Google-Console-Create-instance-template)<br><br>
 [Setup Gitian - Debian - Google Console - Create VM from template](Gitian-building-setup-Gitian-Debian-Google-Console-Create-VM-from-template)<br><br>
