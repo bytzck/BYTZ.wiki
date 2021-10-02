@@ -55,7 +55,7 @@ Please refer to the following documents to set up the operating systems and Giti
 At this point you have two options, you can either use the automated script (found in [https://github.com/bytzcurrency/bytz/blob/develop/contrib/gitian-build.py](https://github.com/bytzcurrency/bytz/blob/develop/contrib/gitian-build.py), only works in Debian/Ubuntu) or you could manually do everything by following this guide.
 If you are using the automated script, then run it with the `-S switch` `contrib/gitian-build.py -S`. Afterwards, run it with the `--build` command (example: `contrib/gitian-build.py -b <signer> 3.1.0`). Otherwise ignore this.
 
-Follow the instructions in [release-process.md](https://github.com/bytzck/BYTZ/wiki/release-process#fetch-and-create-inputs-first-time-or-when-dependency-versions-change)
+Follow the instructions in [release-process.md](release-process#fetch-and-create-inputs-first-time-or-when-dependency-versions-change)
 in the bytz repository under 'Fetch and create inputs' to install sources which require
 manual intervention. Also optionally follow the next step: 'Seed the Gitian sources cache
 and offline git repositories' which will fetch the remaining files required for building
@@ -65,7 +65,7 @@ offline.
 
 
 To build Bytz Core (for Linux, OS X and Windows) just follow the steps under 'perform
-Gitian builds' in [https://github.com/bytzcurrency/bytz/blob/develop/doc/release-process.md](https://github.com/bytzcurrency/bytz/blob/develop/doc/release-process.md#setup-and-perform-gitian-builds) in the Bytz repository.
+Gitian builds' in [release-process.md](release-process.md#setup-and-perform-gitian-builds) in the Bytz repository.
 
 This may take some time as it will build all the dependencies needed for each descriptor.
 These dependencies will be cached after a successful build to avoid rebuilding them when possible.
