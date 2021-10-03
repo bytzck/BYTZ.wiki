@@ -1,1 +1,0 @@
-![VMWare New](vmware-wizard-debian/wizard1.png)
