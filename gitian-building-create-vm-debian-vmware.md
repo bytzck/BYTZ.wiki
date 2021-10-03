@@ -9,56 +9,176 @@ Create Debian VM using VMWare
 
 * ### On the next screen select Custom Configuration
 
-![setup1](vmware-wizard-debian/wizard1.png)
+![wizard1](vmware-wizard-debian/wizard1.png)
 
 * ### Select the machine capability (in this case Workstation 16.x)
 
-![setup2](vmware-wizard-debian/wizard2.png)
+![wizard2](vmware-wizard-debian/wizard2.png)
 
 * ### Browse to the location you saved the Debian iso file and select it here
 
-![setup3](vmware-wizard-debian/wizard3.png)
+![wizard3](vmware-wizard-debian/wizard3.png)
 
 * ### Select guest operating system as Linux and select the most recent version of Debian (in this case 10)
 
-![setup4](vmware-wizard-debian/wizard4.png)
+![wizard4](vmware-wizard-debian/wizard4.png)
 
-* ### Give the VIrtual Machine a name (Debian 11.x 64-bit used here)
+* ### Give the Virtual Machine a name (Debian 11.x 64-bit used here)
 
-![setup5](vmware-wizard-debian/wizard5.png)
+![wizard5](vmware-wizard-debian/wizard5.png)
 
 * ### Select the number of processors for the virtual machine (4 in this case)
 
-![setup6](vmware-wizard-debian/wizard6.png)
+![wizard6](vmware-wizard-debian/wizard6.png)
 
 * ### Select the amount of memory for this machine (4Gb shown here)
 
-![setup7](vmware-wizard-debian/wizard7.png)
+![wizard7](vmware-wizard-debian/wizard7.png)
 
 * ### Set the networking type (NAT is the default)
 
-![setup8](vmware-wizard-debian/wizard8.png)
+![wizard8](vmware-wizard-debian/wizard8.png)
 
-* ### Leave the I/O controller as LSI Logic (unless you have a good reson to change it)
+* ### Leave the I/O controller as LSI Logic (unless you have a good reason to change it)
 
-![setup9](vmware-wizard-debian/wizard9.png)
+![wizard9](vmware-wizard-debian/wizard9.png)
 
 * ### The disk type should stay as SCSI
 
-![setup10](vmware-wizard-debian/wizard10.png)
+![wizard10](vmware-wizard-debian/wizard10.png)
 
 * ### Select "Create a new virtual disk"
 
-![setup11](vmware-wizard-debian/wizard11.png)
+![wizard11](vmware-wizard-debian/wizard11.png)
 
 * ### Set the disk capacity you want (512 GB shown here for reerence)
 
-![setup12](vmware-wizard-debian/wizard12.png)
+![wizard12](vmware-wizard-debian/wizard12.png)
 
 * ### Specify the name you want to use for the disk file
 
-![setup13](vmware-wizard-debian/wizard13.png)
+![wizard13](vmware-wizard-debian/wizard13.png)
 
 * ### Check the settings and click Finish
 
-![wizard finish](vmware-wizard-debian/wizard_finish.png)<br>
+![wizard finish](vmware-wizard-debian/wizard_finish.png)
+
+* ### The system will now reboot using the downloaded Debian ISO file
+
+* ### Select Graphical Install from the boot menu
+
+![setup1](setup-debian/setup1.png)
+
+* ### Select your preferred language to install (English shown)
+
+![setup2](setup-debian/setup2.png)
+
+* ### Select your location (USA shown)
+
+![setup3](setup-debian/setup3.png)
+
+* ### Select the keyboard to use (American English shown)
+
+![setup4](setup-debian/setup4.png)
+
+* ### Wait for the installer components to load
+
+![setup5](setup-debian/setup5.png)
+
+* ### Give the system a hostname
+
+![setup6](setup-debian/setup6.png)
+
+* ### Give the system a domain name
+
+![setup7](setup-debian/setup7.png)
+
+* ### Set the root password
+
+![setup8](setup-debian/setup8.png)
+
+* ### Create a new user which will be used for gitian building
+
+![setup9](setup-debian/setup9.png)
+
+* ### Set the new user's username
+
+![setup10](setup-debian/setup10.png)
+
+* ### Create a password for the new user
+
+![setup11](setup-debian/setup11.png)
+
+* ### Select your timezone
+
+![setup12](setup-debian/setup12.png)
+
+* ### Partition the disk (Guided - use entire disk recommended)
+
+![setup13](setup-debian/setup13.png)
+
+*
+
+![setup14](setup-debian/setup14.png)
+
+*
+
+![setup15](setup-debian/setup15.png)
+
+*
+
+![setup16](setup-debian/setup16.png)
+
+*
+
+![setup17](setup-debian/setup17.png)
+
+*
+
+![setup18](setup-debian/setup18.png)
+
+*
+
+![setup19](setup-debian/setup19.png)
+
+*
+
+![setup20](setup-debian/setup20.png)
+
+*
+
+![setup21](setup-debian/setup21.png)
+
+*
+
+![setup22](setup-debian/setup22.png)
+
+*
+
+![setup23](setup-debian/setup23.png)
+
+*
+
+![setup24](setup-debian/setup24.png)
+
+*
+
+![setup25](setup-debian/setup25.png)
+
+*
+
+![setup26](setup-debian/setup26.png)
+
+*
+
+![setup27](setup-debian/setup27.png)
+
+*
+
+![setup28](setup-debian/setup28.png)
+
+*
+
+![setup29](setup-debian/setup29.png)
+
+*
