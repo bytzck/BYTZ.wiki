@@ -37,16 +37,28 @@ Create Debian VM using VMWare
 
 * ### Set the networking type (NAT is the default)
 
-![setup8](vmware-wizard-debian/wizard8.png)<br>
-* <br>
-![setup9](vmware-wizard-debian/wizard9.png)<br>
-* <br>
-![setup10](vmware-wizard-debian/wizard10.png)<br>
-* <br>
-![setup11](vmware-wizard-debian/wizard11.png)<br>
-* <br>
-![setup12](vmware-wizard-debian/wizard12.png)<br>
-* <br>
-![setup13](vmware-wizard-debian/wizard13.png)<br>
-* <br>
+![setup8](vmware-wizard-debian/wizard8.png)
+
+* ### Leave the I/O controller as LSI Logic (unless you have a good reson to change it)
+
+![setup9](vmware-wizard-debian/wizard9.png)
+
+* ### The disk type should stay as SCSI
+
+![setup10](vmware-wizard-debian/wizard10.png)
+
+* ### Select "Create a new virtual disk"
+
+![setup11](vmware-wizard-debian/wizard11.png)
+
+* ### Set the disk capacity you want (512 GB shown here for reerence)
+
+![setup12](vmware-wizard-debian/wizard12.png)
+
+* ### Specify the name you want to use for the disk file
+
+![setup13](vmware-wizard-debian/wizard13.png)
+
+* ### Check the settings and click Finish
+
 ![wizard finish](vmware-wizard-debian/wizard_finish.png)<br>
