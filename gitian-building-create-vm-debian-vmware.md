@@ -117,68 +117,68 @@ Create Debian VM using VMWare
 
 ![setup13](setup-debian/setup13.png)
 
-*
+* ### Select the new disk  to partition
 
 ![setup14](setup-debian/setup14.png)
 
-*
+* ### Select "All files in one partition"
 
 ![setup15](setup-debian/setup15.png)
 
-*
+* ### Select "Finish partitioning and write changes to disk"
 
 ![setup16](setup-debian/setup16.png)
 
-*
+* ### Select "Yes" to write the changes to the disk
 
 ![setup17](setup-debian/setup17.png)
 
-*
+* ### Wait for the base system to be installed
 
 ![setup18](setup-debian/setup18.png)
 
-*
+* ### Select "No" when asked for extra installation media
 
 ![setup19](setup-debian/setup19.png)
 
-*
+* ### Select your location to find a pacakage repository close to you (United States shown)
 
 ![setup20](setup-debian/setup20.png)
 
-*
+* ### Select a package mirror from the list
 
 ![setup21](setup-debian/setup21.png)
 
-*
+* ### Configure a proxy if needed
 
 ![setup22](setup-debian/setup22.png)
 
-*
+* ### Wait for the package manager to configure itself
 
 ![setup23](setup-debian/setup23.png)
 
-*
+* ### Make your choice whether to participate in the package usage survey
 
 ![setup24](setup-debian/setup24.png)
 
-*
+* ### Make sure to select ssh server here so you can log in at a later date
 
 ![setup25](setup-debian/setup25.png)
 
-*
+* ### Wait for the software to install
 
 ![setup26](setup-debian/setup26.png)
 
-*
+* ### Select "Yes" here to set up the boot loader
 
 ![setup27](setup-debian/setup27.png)
 
-*
+* ### Select "/dev/sda" to install the boot loader on
 
 ![setup28](setup-debian/setup28.png)
 
-*
+* ### Installation is now complete
 
 ![setup29](setup-debian/setup29.png)
 
-*
+* ### Choose continue to boot into your Debian Operating System
