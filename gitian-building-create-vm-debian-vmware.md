@@ -51,7 +51,7 @@ Create Debian VM using VMWare
 
 ![wizard11](vmware-wizard-debian/wizard11.png)
 
-* ### Set the disk capacity you want (512 GB shown here for reerence)
+* ### Set the disk capacity you want (512 GB shown here for reference)
 
 ![wizard12](vmware-wizard-debian/wizard12.png)
 
