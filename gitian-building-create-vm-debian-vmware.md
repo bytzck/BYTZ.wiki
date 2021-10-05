@@ -61,7 +61,7 @@ Create Debian VM using VMWare
 
 * ### Check the settings and click Finish
 
-![wizard finish](vmware-wizard-debian/wizard_finish.png)
+![wizard finish](vmware-wizard-debian/wizard14.png)
 
 * ### The system will now reboot using the downloaded Debian ISO file
 
@@ -182,3 +182,32 @@ Create Debian VM using VMWare
 ![setup29](setup-debian/setup29.png)
 
 * ### Choose continue to boot into your Debian Operating System
+
+* ### Log in to your new debian install as your chosen user and note the ip address using the command "ip -4 addr" at the command prompt then shut down the system
+
+* ### From the VMWare Main menu select Edit -> VIrtual Network Editor, select vmnet8 NAT and clisk on  NAT Settings
+
+![setup31](setup-debian/setup31.png)
+
+* ### Enter your sudo password to get to the NAT settings
+
+![setup30](setup-debian/setup30.png)
+
+* ### Click "Add"
+
+![setup32](setup-debian/setup32.png)
+
+* ### Enter the Port you want to use on the local system, the IP address you noted for the vitual machine and the ssh port (22) that you want forwarded to your local machine, clieck "Save"
+
+![setup33](setup-debian/setup33.png)
+
+* ### Click "Save"
+
+![setup34](setup-debian/setup34.png)
+
+* ### Click "Save"
+
+![setup31](setup-debian/setup31.png)
+
+* ### Restart your VM and you can ssh in to it using ssh <user>@localhost -p <local port>
+
