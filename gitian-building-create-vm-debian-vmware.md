@@ -65,7 +65,10 @@ Create Debian VM using VMWare
 
 * ### The system will now reboot using the downloaded Debian ISO file
 
-* ### Select Graphical Install from the boot menu
+# Install Debian on the Virtual Machine
+----------------------------------------
+
+* ### Select Install from the boot menu. We do not need to install the graphical environment
 
 ![setup1](setup-debian/setup1.png)
 
@@ -73,7 +76,7 @@ Create Debian VM using VMWare
 
 ![setup2](setup-debian/setup2.png)
 
-* ### Select your location (USA shown)
+* ### Select your location (United States shown)
 
 ![setup3](setup-debian/setup3.png)
 
@@ -97,117 +100,127 @@ Create Debian VM using VMWare
 
 ![setup8](setup-debian/setup8.png)
 
-* ### Create a new user which will be used for gitian building
+* ### Confirm the root password
 
 ![setup9](setup-debian/setup9.png)
 
-* ### Set the new user's username
+* ### Create a new user which will be used for gitian building
 
 ![setup10](setup-debian/setup10.png)
 
-* ### Create a password for the new user
+* ### Set the new user's username
 
 ![setup11](setup-debian/setup11.png)
 
-* ### Select your timezone
+* ### Create a password for the new user
 
 ![setup12](setup-debian/setup12.png)
 
-* ### Partition the disk (Guided - use entire disk recommended)
+* ### Confirm the password for the new user
 
 ![setup13](setup-debian/setup13.png)
 
-* ### Select the new disk  to partition
+* ### Select your timezone
 
 ![setup14](setup-debian/setup14.png)
 
-* ### Select "All files in one partition"
+* ### Partition the disk (Guided - use entire disk recommended)
 
 ![setup15](setup-debian/setup15.png)
 
-* ### Select "Finish partitioning and write changes to disk"
+* ### Select the new disk  to partition
 
 ![setup16](setup-debian/setup16.png)
 
-* ### Select "Yes" to write the changes to the disk
+* ### Select "All files in one partition"
 
 ![setup17](setup-debian/setup17.png)
 
-* ### Wait for the base system to be installed
+* ### Select "Finish partitioning and write changes to disk"
 
 ![setup18](setup-debian/setup18.png)
 
-* ### Select "No" when asked for extra installation media
+* ### Select "Yes" to write the changes to the disk
 
 ![setup19](setup-debian/setup19.png)
 
-* ### Select your location to find a pacakage repository close to you (United States shown)
+* ### Wait for the base system to be installed
 
 ![setup20](setup-debian/setup20.png)
 
-* ### Select a package mirror from the list
+* ### Select "No" when asked for extra installation media
 
 ![setup21](setup-debian/setup21.png)
 
-* ### Configure a proxy if needed
+* ### Select your location to find a package repository close to you (United States shown)
 
 ![setup22](setup-debian/setup22.png)
 
-* ### Wait for the package manager to configure itself
+* ### Select a package mirror from the list
 
 ![setup23](setup-debian/setup23.png)
 
-* ### Make your choice whether to participate in the package usage survey
+* ### Configure a proxy if needed
 
 ![setup24](setup-debian/setup24.png)
 
-* ### Make sure to select ssh server here so you can log in at a later date
+* ### Wait for the package manager to configure itself
 
 ![setup25](setup-debian/setup25.png)
 
-* ### Wait for the software to install
+* ### Make your choice whether to participate in the package usage survey
 
 ![setup26](setup-debian/setup26.png)
 
-* ### Select "Yes" here to set up the boot loader
+* ### Make sure to select ssh server here so you can log in to your system and deselect Debian Desktop Environment and GNOME
 
 ![setup27](setup-debian/setup27.png)
 
-* ### Select "/dev/sda" to install the boot loader on
+* ### Wait for the software to install
 
 ![setup28](setup-debian/setup28.png)
 
-* ### Installation is now complete
+* ### Select "Yes" here to set up the boot loader
 
 ![setup29](setup-debian/setup29.png)
+
+* ### Select "/dev/sda" to install the boot loader on
+
+![setup30](setup-debian/setup30.png)
+
+* ### Wait for the installation to complete
+
+![setup31](setup-debian/setup31.png)
+
+* ### Installation is now complete
+
+![setup32](setup-debian/setup32.png)
 
 * ### Choose continue to boot into your Debian Operating System
 
 * ### Log in to your new debian install as your chosen user and note the ip address using the command "ip -4 addr" at the command prompt then shut down the system
 
-* ### From the VMWare Main menu select Edit -> VIrtual Network Editor, select vmnet8 NAT and click on  NAT Settings
-
-![setup31](setup-debian/setup31.png)
-
-* ### Enter your sudo password to get to the NAT settings
-
-![setup30](setup-debian/setup30.png)
-
-* ### Click "Add"
-
-![setup32](setup-debian/setup32.png)
-
-* ### Enter the Port you want to use on the local system, the IP address you noted for the vitual machine and the ssh port (22) that you want forwarded to your local machine, click "Save"
-
 ![setup33](setup-debian/setup33.png)
 
-* ### Click "Save"
+* ### From the VMWare Main menu select Edit -> VIrtual Network Editor, select vmnet8 NAT and click on  NAT Settings
 
 ![setup34](setup-debian/setup34.png)
 
+* ### Enter your sudo password to get to the NAT settings
+
+![setup35](setup-debian/setup35.png)
+
+* ### Click "Add"
+
+![setup36](setup-debian/setup36.png)
+
+* ### Enter the Port you want to use on the local system, the IP address you noted for the vitual machine and the ssh port (22) that you want forwarded to your local machine, click "Save"
+
+![setup37](setup-debian/setup37.png)
+
 * ### Click "Save"
 
-![setup31](setup-debian/setup31.png)
+![setup38](setup-debian/setup38.png)
 
-* ### Restart your VM and you can ssh in to it using ssh *user*@localhost -p *host port*
+* ### Restart your VM and you can ssh in to it using ssh *user*@localhost -p *port*
 
