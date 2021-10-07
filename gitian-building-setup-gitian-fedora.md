@@ -11,7 +11,6 @@ Setting up Fedora for Gitian building
 
 In this section we will be setting up the Fedora installation for Gitian building.
 We assume that a user `gitianuser` was previously created and added to the `wheel` group.
-
 To repeat ths step, log in as `root` and type:
 
 ```bash
@@ -75,20 +74,20 @@ cd ..
 
 **Note**: When sudo asks for a password, enter the password for the user `gitianuser` not for `root`.
 
-Clone the git repositories for bitcoin and Gitian.
+Clone the git repositories for BYTZ and Gitian.
 
 ```bash
 git clone https://github.com/devrandom/gitian-builder.git
-git clone https://github.com/bitcoin/bitcoin
-git clone https://github.com/bitcoin-core/gitian.sigs.git
-git clone https://github.com/bitcoin-core/bitcoin-detached-sigs.git
+git clone https://github.com/bytzcurrency/bitcoin
+git clone https://github.com/bytzcurrency/gitian.sigs.git
+git clone https://github.com/bytzcurrency/bytz-detached-sigs.git
 ```
 
 Setting up the Gitian image
 -------------------------
 
 Gitian needs a virtual image of the operating system to build in.
-Currently this is Ubuntu Trusty x86_64.
+Currently this is Ubuntu Bionic x86_64.
 This image will be copied and used every time that a build is started to
 make sure that the build is deterministic.
 Creating the image will take a while, but only has to be done once.
@@ -98,7 +97,7 @@ Execute the following as user `gitianuser`:
 ```bash
 cd gitian-builder
 git checkout 686a00ad712e30ba3a7850c16ef32f650df5b5dc # This version seems to work better than master
-bin/make-base-vm --lxc --arch amd64 --suite trusty
+bin/make-base-vm --lxc --arch amd64 --suite bionic
 ```
 
 There will be a lot of warnings printed during the build of the image. These can be ignored.

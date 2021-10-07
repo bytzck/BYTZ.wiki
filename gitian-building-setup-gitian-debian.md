@@ -15,7 +15,14 @@ We assume that a user `gitianuser` was previously added.
 First we need to set up dependencies. Type/paste the following in the terminal:
 
 ```bash
-sudo apt-get install git ruby apt-cacher-ng qemu-utils debootstrap lxc python-cheetah parted kpartx bridge-utils make ubuntu-archive-keyring curl firewalld
+su -
+<enter root password>
+apt-get -y install sudo git
+visudo
+add the following lines to the file on a new line
+gitianuser  ALL=(ALL:ALL) NOPASSWD:ALL
+hit ctl +x to exit
+logout
 ```
 
 Then set up LXC and the rest with the following, which is a complex jumble of settings and workarounds:
@@ -26,19 +33,11 @@ sudo -s
 # that the build script can execute it without providing a password
 echo "%sudo ALL=NOPASSWD: /usr/bin/lxc-start" > /etc/sudoers.d/gitian-lxc
 echo "%sudo ALL=NOPASSWD: /usr/bin/lxc-execute" >> /etc/sudoers.d/gitian-lxc
-# make /etc/rc.local script that sets up bridge between guest and host
-echo '#!/bin/sh -e' > /etc/rc.local
-echo 'brctl addbr br0' >> /etc/rc.local
-echo 'ip addr add 10.0.3.2/24 broadcast 10.0.3.255 dev br0' >> /etc/rc.local
-echo 'ip link set br0 up' >> /etc/rc.local
-echo 'firewall-cmd --zone=trusted --add-interface=br0' >> /etc/rc.local
-echo 'exit 0' >> /etc/rc.local
 # make sure that USE_LXC is always set when logging in as gitianuser,
-# and configure LXC IP addresses
+# and configure LXC BRIDGE interface
 echo 'export USE_LXC=1' >> /home/gitianuser/.profile
-echo 'export GITIAN_HOST_IP=10.0.3.2' >> /home/gitianuser/.profile
-echo 'export LXC_GUEST_IP=10.0.3.5' >> /home/gitianuser/.profile
-reboot
+echo 'export LXC_BRIDGE="lxcbr0"' >> /home/gitianuser/.profile
+sudo reboot
 ```
 
 At the end Debian is rebooted to make sure that the changes take effect. The steps in this
@@ -66,20 +65,20 @@ cd ..
 
 **Note**: When sudo asks for a password, enter the password for the user `gitianuser` not for `root`.
 
-Clone the git repositories for bitcoin and Gitian.
+Clone the git repositories for BYTZ and Gitian.
 
 ```bash
 git clone https://github.com/devrandom/gitian-builder.git
-git clone https://github.com/bitcoin/bitcoin
-git clone https://github.com/bitcoin-core/gitian.sigs.git
-git clone https://github.com/bitcoin-core/bitcoin-detached-sigs.git
+git clone https://github.com/bytzcurrency/bytz
+git clone https://github.com/bytzcurrency/gitian.sigs.git
+git clone https://github.com/bytzcurrency/bytz-detached-sigs.git
 ```
 
 Setting up the Gitian image
 -------------------------
 
 Gitian needs a virtual image of the operating system to build in.
-Currently this is Ubuntu Trusty x86_64.
+Currently this is Ubuntu Bionic x86_64.
 This image will be copied and used every time that a build is started to
 make sure that the build is deterministic.
 Creating the image will take a while, but only has to be done once.
@@ -87,8 +86,7 @@ Creating the image will take a while, but only has to be done once.
 Execute the following as user `gitianuser`:
 
 ```bash
-cd gitian-builder
-bin/make-base-vm --lxc --arch amd64 --suite trusty
+bytz/contrib/gitian-builder.py -S
 ```
 
 There will be a lot of warnings printed during the build of the image. These can be ignored.
