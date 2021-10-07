@@ -51,19 +51,7 @@ Installing Gitian
 Re-login as the user `gitianuser` that was created during installation.
 The rest of the steps in this guide will be performed as that user.
 
-There is no `python-vm-builder` package in Debian, so we need to install it from source ourselves,
-
-```bash
-wget http://archive.ubuntu.com/ubuntu/pool/universe/v/vm-builder/vm-builder_0.12.4+bzr494.orig.tar.gz
-echo "76cbf8c52c391160b2641e7120dbade5afded713afaa6032f733a261f13e6a8e  vm-builder_0.12.4+bzr494.orig.tar.gz" | sha256sum -c
-# (verification -- must return OK)
-tar -zxvf vm-builder_0.12.4+bzr494.orig.tar.gz
-cd vm-builder-0.12.4+bzr494
-sudo python setup.py install
-cd ..
-```
-
-**Note**: When sudo asks for a password, enter the password for the user `gitianuser` not for `root`.
+**Note**: If sudo asks for a password, enter the password for the user `gitianuser` not for `root`.
 
 Clone the git repositories for BYTZ and Gitian.
 
@@ -91,4 +79,4 @@ bytz/contrib/gitian-builder.py -S
 
 There will be a lot of warnings printed during the build of the image. These can be ignored.
 
-**Note**: When sudo asks for a password, enter the password for the user `gitianuser` not for `root`.
+**Note**: If sudo asks for a password, enter the password for the user `gitianuser` not for `root`.
