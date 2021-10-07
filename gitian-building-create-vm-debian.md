@@ -8,47 +8,38 @@ Table of Contents
 
 Create a new VirtualBox VM
 ---------------------------
-In the VirtualBox GUI click "New" and choose the following parameters in the wizard:
+* ### In the VirtualBox GUI click "New" and choose the following parameters in the wizard:
 
-![](figs/create_new_vm_debian.png)
+![](vbox-create-debian/VBox1.png)
 
-- Type: Linux, Debian (64-bit)
+* ### Type: Linux, Debian (64-bit)
+* ### Memory Size: at least 4096MB, anything less and the build might not complete.
+* ### Hard Disk: Create a virtual hard disk now
+* ### Click Create
 
-![](figs/create_vm_memsize.png)
+![](vbox-create-debian/VBox2.png)
 
-- Memory Size: at least 3000MB, anything less and the build might not complete.
+* ### Hard Disk file type: Use the default, VDI (VirtualBox Disk Image)
+* ### Storage on physical hard disk: Dynamically Allocated
+* ### File location and size: at least 40GB; as low as 20GB *may* be possible, but better to err on the safe side
+* ### Click `Create`
 
-![](figs/create_vm_hard_disk.png)
+![](vbox-create-debian/VBox3.png)
 
-- Hard Disk: Create a virtual hard disk now
+## After creating the VM, we need to configure it.
 
-![](figs/create_vm_hard_disk_file_type.png)
+* ### Click the `Settings` button, then go to `System` tab and `Processor` sub-tab. Increase the number of processors to the number of cores on your machine if you want builds to be faster.
 
-- Hard Disk file type: Use the default, VDI (VirtualBox Disk Image)
+![](vbox-create-debian/VBox4.png)
 
-![](figs/create_vm_storage_physical_hard_disk.png)
+* ### Go to the `Network` tab. Adapter 1 should be attached to `NAT`.
+* ### Click `Advanced`, then `Port Forwarding`. We want to set up a port through which we can reach the VM to get files in and out.
 
-- Storage on physical hard disk: Dynamically Allocated
+![](vbox-create-debian/VBox5.png)
 
-![](figs/create_vm_file_location_size.png)
+* ### Create a new rule by clicking the plus icon.
 
-- File location and size: at least 40GB; as low as 20GB *may* be possible, but better to err on the safe side
-- Click `Create`
-
-After creating the VM, we need to configure it.
-
-- Click the `Settings` button, then go to `System` tab and `Processor` sub-tab. Increase the number of processors to the number of cores on your machine if you want builds to be faster.
-
-![](figs/system_settings.png)
-
-- Go to the `Network` tab. Adapter 1 should be attached to `NAT`.
-
-![](figs/network_settings.png)
-
-- Click `Advanced`, then `Port Forwarding`. We want to set up a port through which we can reach the VM to get files in and out.
-- Create a new rule by clicking the plus icon.
-
-![](figs/port_forwarding_rules.png)
+![](vbox-create-debian/VBox6.png)
 
 - Set up the new rule the following way:
   - Name: `SSH`
@@ -58,114 +49,163 @@ After creating the VM, we need to configure it.
   - Leave Guest IP empty
   - Guest Port: `22`
 
-- Click `Ok` twice to save.
+* ### Click `Ok` twice to save.
 
-Get the [Debian 8.x net installer](https://cdimage.debian.org/cdimage/archive/8.10.0/amd64/iso-cd/debian-8.10.0-amd64-netinst.iso) (a more recent minor version should also work, see also [Debian Network installation](https://www.debian.org/CD/netinst/)).
+Get the [Debian 11.x net installer](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-11.0.0-amd64-netinst.iso) (a more recent minor version should also work, see also [Debian Network installation](https://www.debian.org/CD/netinst/)).
 This DVD image can be [validated](https://www.debian.org/CD/verify) using a SHA256 hashing tool, for example on
 Unixy OSes by entering the following in a terminal:
 
-    echo "896cc42998edf65f1db4eba83581941fb2a584f2214976432b841af96b17ccda  debian-8.10.0-amd64-netinst.iso" | sha256sum -c
+    echo "ae6d563d2444665316901fe7091059ac34b8f67ba30f9159f7cef7d2fdc5bf8a  debian-11.0.0-amd64-netinst.iso" | sha256sum -c
     # (must return OK)
 
 Replace `sha256sum` with `shasum` on OSX.
 
-Then start the VM. On the first launch you will be asked for a CD or DVD image. Choose the downloaded ISO.
+* ### Start the VM. On the first launch you will be asked for a CD or DVD image. Choose the downloaded ISO by selecting "Add" when given the list of media.
 
-![](figs/select_startup_disk_debian.png)
+![](vbox-create-debian/VBox7.png)
+
+* ### Select the Debian 11 ISO file that you downloaded above
+
+![](vbox-create-debian/VBox8.png)
+
+* ### Click Start and your virtual machine will start using the Debian installer ISO
+
+![](vbox-create-debian/VBox9.png)
 
 Installing Debian
 ------------------
 
 This section will explain how to install Debian on the newly created VM.
 
-- Choose the non-graphical installer.  We do not need the graphical environment; it will only increase installation time and disk usage.
+* ### Select Install from the boot menu. We do not need to install the graphical environment
 
-![](figs/debian_install_1_boot_menu.png)
+![setup1](setup-debian/setup1.png)
 
-**Note**: Navigating in the Debian installer:
-To keep a setting at the default and proceed, just press `Enter`.
-To select a different button, press `Tab`.
+* ### Select your preferred language to install (English shown)
 
-- Choose locale and keyboard settings (doesn't matter, you can just go with the defaults or select your own information)
+![setup2](setup-debian/setup2.png)
 
-![](figs/debian_install_2_select_a_language.png)
-![](figs/debian_install_3_select_location.png)
-![](figs/debian_install_4_configure_keyboard.png)
+* ### Select your location (United States shown)
 
-- The VM will detect network settings using DHCP, this should all proceed automatically
-- Configure the network:
-  - Hostname `debian`.
-  - Leave domain name empty.
+![setup3](setup-debian/setup3.png)
 
-![](figs/debian_install_5_configure_the_network.png)
-![](figs/debian_install_6_domain_name.png)
+* ### Select the keyboard to use (American English shown)
 
-- You can leave the root password empty. Otherwise, enter it twice and remember it for later.
+![setup4](setup-debian/setup4.png)
 
-![](figs/debian_install_6a_set_up_root_password.png)
+* ### Wait for the installer components to load
 
-- Name the new user `gitianuser` (the full name doesn't matter, you can leave it empty)
-- Set the account username as `gitianuser`
+![setup5](setup-debian/setup5.png)
 
-![](figs/debian_install_7_set_up_user_fullname.png)
-![](figs/debian_install_8_set_up_username.png)
+* ### Give the system a hostname
 
-- Choose a user password and enter it twice (remember it for later)
+![setup6](setup-debian/setup6.png)
 
-![](figs/debian_install_9_user_password.png)
+* ### Give the system a domain name
 
-- The installer will set up the clock using a time server; this process should be automatic
-- Set up the clock: choose a time zone (depends on the locale settings that you picked earlier; specifics don't matter)  
+![setup7](setup-debian/setup7.png)
 
-![](figs/debian_install_10_configure_clock.png)
+* ### Set the root password
 
-- Disk setup
-  - Partitioning method: Guided - Use the entire disk
+![setup8](setup-debian/setup8.png)
 
-![](figs/debian_install_11_partition_disks.png)
+* ### Confirm the root password
 
-  - Select disk to partition: SCSI1 (0,0,0)
+![setup9](setup-debian/setup9.png)
 
-![](figs/debian_install_12_choose_disk.png)
+* ### Create a new user which will be used for gitian building
 
-  - Partition Disks -> *All files in one partition*
+![setup10](setup-debian/setup10.png)
 
-![](figs/all_files_in_one_partition.png)
+* ### Set the new user's username
 
-  - Finish partitioning and write changes to disk -> *Yes* (`Tab`, `Enter` to select the `Yes` button)
+![setup11](setup-debian/setup11.png)
 
-![](figs/debian_install_14_finish.png)
-![](figs/debian_install_15_write_changes.png)
+* ### Create a password for the new user
 
-- The base system will be installed, this will take a minute or so
-- Choose a mirror (any will do)
+![setup12](setup-debian/setup12.png)
 
-![](figs/debian_install_16_choose_a_mirror.png)
+* ### Confirm the password for the new user
 
-- Enter proxy information (unless you are on an intranet, leave this empty)
+![setup13](setup-debian/setup13.png)
 
-![](figs/debian_install_18_proxy_settings.png)
+* ### Select your timezone
 
-- Wait a bit while 'Select and install software' runs
-- Participate in popularity contest -> *No*
-- Choose software to install. We need just the base system.
-- Make sure only 'SSH server' and 'Standard System Utilities' are checked
-- Uncheck 'Debian Desktop Environment' and 'Print Server'
+![setup14](setup-debian/setup14.png)
 
-![](figs/debian_install_19_software_selection.png)
+* ### Partition the disk (Guided - use entire disk recommended)
 
-- Install the GRUB boot loader to the master boot record? -> Yes
+![setup15](setup-debian/setup15.png)
 
-![](figs/debian_install_20_install_grub.png)
+* ### Select the new disk  to partition
 
-- Device for boot loader installation -> ata-VBOX_HARDDISK
+![setup16](setup-debian/setup16vb.png)
 
-![](figs/debian_install_21_install_grub_bootloader.png)
+* ### Select "All files in one partition"
 
-- Installation Complete -> *Continue*
-- After installation, the VM will reboot and you will have a working Debian VM. Congratulations!
+![setup17](setup-debian/setup17.png)
 
-![](figs/debian_install_22_finish_installation.png)
+* ### Select "Finish partitioning and write changes to disk"
+
+![setup18](setup-debian/setup18vb.png)
+
+* ### Select "Yes" to write the changes to the disk
+
+![setup19](setup-debian/setup19.png)
+
+* ### Wait for the base system to be installed
+
+![setup20](setup-debian/setup20.png)
+
+* ### Select "No" when asked for extra installation media
+
+![setup21](setup-debian/setup21.png)
+
+* ### Select your location to find a package repository close to you (United States shown)
+
+![setup22](setup-debian/setup22.png)
+
+* ### Select a package mirror from the list
+
+![setup23](setup-debian/setup23.png)
+
+* ### Configure a proxy if needed
+
+![setup24](setup-debian/setup24.png)
+
+* ### Wait for the package manager to configure itself
+
+![setup25](setup-debian/setup25.png)
+
+* ### Make your choice whether to participate in the package usage survey
+
+![setup26](setup-debian/setup26.png)
+
+* ### Make sure to select ssh server here so you can log in to your system and deselect Debian Desktop Environment and GNOME
+
+![setup27](setup-debian/setup27.png)
+
+* ### Wait for the software to install
+
+![setup28](setup-debian/setup28.png)
+
+* ### Select "Yes" here to set up the boot loader
+
+![setup29](setup-debian/setup29.png)
+
+* ### Select "/dev/sda" to install the boot loader on
+
+![setup30](setup-debian/setup30.png)
+
+* ### Wait for the installation to complete
+
+![setup31](setup-debian/setup31.png)
+
+* ### Installation is now complete
+
+![setup32](setup-debian/setup32.png)
+
+* ### Choose continue to boot into your Debian Operating System
 
 Connecting to the VM
 ----------------------
