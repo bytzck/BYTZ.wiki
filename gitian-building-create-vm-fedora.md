@@ -13,14 +13,14 @@ In the VirtualBox GUI click "New" and choose the following parameters in the wiz
 
 ![](vbox-create-fedora/VBox1.png)
 * ### Type: Linux, Fedora (64-bit)
-* ###  Memory Size: at least 3000MB, anything less and the build might not complete.
+* ###  Memory Size: at least 4096MB, anything less and the build might not complete.
 * ###  Hard Disk: Create a virtual hard disk now
 * ###  Click `Create`
 ![](vbox-create-fedora/VBox2.png)
 
-- Hard Disk file type: Use the default, VDI (VirtualBox Disk Image)
-- Storage on physical hard disk: Dynamically Allocated
-- File location and size: at least 40GB; as low as 20GB *may* be possible, but better to err on the safe side
+* ### Hard Disk file type: Use the default, VDI (VirtualBox Disk Image)
+* ### Storage on physical hard disk: Dynamically Allocated
+* ###  File location and size: at least 40GB; as low as 20GB *may* be possible, but better to err on the safe side
 * ###  Click `Create`
 
 ![](vbox-create-fedora/VBox3.png)
