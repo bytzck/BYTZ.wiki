@@ -8,70 +8,64 @@ Table of Contents
 
 Create a new VirtualBox VM
 ---------------------------
+
 In the VirtualBox GUI click "New" and choose the following parameters in the wizard:
 
-![](figs/create_new_vm_fedora.png)
-
-- Type: Linux, Fedora (64-bit)
-
-![](figs/create_vm_memsize.png)
-
-- Memory Size: at least 3000MB, anything less and the build might not complete.
-
-![](figs/create_vm_hard_disk.png)
-
-- Hard Disk: Create a virtual hard disk now
-
-![](figs/create_vm_hard_disk_file_type.png)
+![](vbox-create-fedora/VBox1.png)
+* ### Type: Linux, Fedora (64-bit)
+* ###  Memory Size: at least 3000MB, anything less and the build might not complete.
+* ###  Hard Disk: Create a virtual hard disk now
+* ###  Click `Create`
+![](vbox-create-fedora/VBox2.png)
 
 - Hard Disk file type: Use the default, VDI (VirtualBox Disk Image)
-
-![](figs/create_vm_storage_physical_hard_disk.png)
-
 - Storage on physical hard disk: Dynamically Allocated
-
-![](figs/create_vm_file_location_size.png)
-
 - File location and size: at least 40GB; as low as 20GB *may* be possible, but better to err on the safe side
-- Click `Create`
+* ###  Click `Create`
+
+![](vbox-create-fedora/VBox3.png)
 
 After creating the VM, we need to configure it.
+* ###  Click the `Settings` button, then go to `System` tab and `Processor` sub-tab. Increase the number of processors to the number of cores on your machine if you want builds to be faster.
 
-- Click the `Settings` button, then go to `System` tab and `Processor` sub-tab. Increase the number of processors to the number of cores on your machine if you want builds to be faster.
+![](vbox-create-fedora/VBox4.png)
+* ### Go to the `Network` tab. Adapter 1 should be attached to `NAT`.
 
-![](figs/system_settings.png)
+![](vbox-create-fedora/VBox5.png)
+* ### - Click `Advanced`, then `Port Forwarding`. We want to set up a port through which we can reach the VM to get files in and out.
+* ###  Create a new rule by clicking the plus icon.
 
-- Go to the `Network` tab. Adapter 1 should be attached to `NAT`.
+![](vbox-create-fedora/VBox6.png)
 
-![](figs/network_settings.png)
+* ### Set up the new rule the following way:
+ - Name: `SSH`
+ - Protocol: `TCP`
+ - Leave Host IP empty
+ - Host Port: `22222`
+ - Leave Guest IP empty
+ - Guest Port: `22`
+- * ### Click `Ok` twice to save.
 
-- Click `Advanced`, then `Port Forwarding`. We want to set up a port through which we can reach the VM to get files in and out.
-- Create a new rule by clicking the plus icon.
-
-![](figs/port_forwarding_rules.png)
-
-- Set up the new rule the following way:
-  - Name: `SSH`
-  - Protocol: `TCP`
-  - Leave Host IP empty
-  - Host Port: `22222`
-  - Leave Guest IP empty
-  - Guest Port: `22`
-
-- Click `Ok` twice to save.
-
-Get the [Fedora 26 Netinstall Image](https://download.fedoraproject.org/pub/fedora/linux/releases/26/Workstation/x86_64/iso/Fedora-Workstation-netinst-x86_64-26-1.5.iso) (any resonably recent release should work as well, see [Fedora Workstation Download page](https://getfedora.org/en/workstation/download/)).
+Get the [Fedora 34 Netinstall Image](https://download.fedoraproject.org/pub/fedora/linux/releases/34/Everything/x86_64/iso/Fedora-Everything-netinst-x86_64-34-1.2.iso) (any resonably recent release should work as well, see [Fedora Workstation Download page](https://getfedora.org/en/workstation/download/)).
 This DVD image can be [validated](https://getfedora.org/verify) using a SHA256 hashing tool, for example on
 Unixy OSes by entering the following in a terminal:
 
-    echo "f514040516dc512119aad6316746569b231e157724d4f257af76825c483e1598  Fedora-Workstation-netinst-x86_64-26-1.5.iso" | sha256sum -c
+    echo "eb617779a454f9792a84985d1d6763f78c485e89a0d09e9e62b4dabcd540aff9  Fedora-Everything-netinst-x86_64-34-1.2.iso" | sha256sum -c
     # (must return OK)
 
 Replace `sha256sum` with `shasum` on OSX.
 
-Then start the VM. On the first launch you will be asked for a CD or DVD image. Choose the downloaded ISO.
+* ### Start the VM. On the first launch you will be asked for a CD or DVD image. Choose the downloaded ISO by selecting "Add" when given the list of media.
 
-![](figs/select_startup_disk_fedora.png)
+![](vbox-create-fedora/VBox7.png)
+
+* ### Select the Fedora 34 ISO file that you downloaded above
+
+![](vbox-create-fedora/VBox8.png)
+
+* ### Click Start and your virtual machine will start using the Fedora installer ISO
+
+![](vbox-create-fedora/VBox9.png)
 
 Installing Fedora
 ------------------
@@ -80,35 +74,42 @@ This section will explain how to install Fedora on the newly created VM.
 
 - Choose the default option. This will start the graphical installer.
 
-![](figs/fedora_install_1_boot_menu.png)
+![](vbox-create-fedora/setup1.png)
 
 - Pick the language, locale and keyboard settings of your choice. You can just go with the defaults or select your own information.
 
+![](vbox-create-fedora/setup3.png)
+
 - The VM will detect network settings using DHCP, this should all proceed automatically
 - Afterward, the installer will automatically pick an appropriate *Installation Source* (closest mirror) and starts fetching the package metadata.
-- Then, click the button for *Software Selection* and choose the *Minimal Install* from as the base environment and no addons for the selected environment. This will reduce installation time and disk usage.
-- Finally, open the settings for *Installation Destination* and click *Done*. The default settings are just fine.
 
 - The *Installation Summary* should look like this:
 
-![](figs/fedora_install_2_summary.png)
+![](vbox-create-fedora/setup4.png)
 
-- Confirm by clicking on *Begin Installation*.
+- Open the settings for *Installation Destination* and click *Done*. The default settings are just fine.
+
+![](vbox-create-fedora/setup5.png)
+
 - Choose a root password and enter it twice (remember it for later)
-- Also, create a new user. Name the new user `gitianuser` (the full name doesn't matter, you can leave it empty)
-- Select *Make this user administrator* to add them to the wheel group.
-- Choose a user password and enter it twice (remember it for later)
 
-![](figs/fedora_install_3_users.png)
+![](vbox-create-fedora/setup6.png)
+- Confirm by clicking on *Begin Installation*.
 
-- Complete the installation by clicking *Finish configuration*. Then wait for it to complete and select *Reboot*.
-- If the greeter asks you to install fedora, make sure to remove the ISO: In the running VirtualBox instance, select *Devices* > *Optical Drives* > *Remove disk from virtual drive*. Then reboot again.
-- After reboot you will have a working Fedora VM. Congratulations!
+![](vbox-create-fedora/setup7.png)
+
+* ### Wait for the VM to finish installing
+
+![](vbox-create-fedora/setup8.png)
+* ### The system is now installed click `Reboot System`
+
+![](vbox-create-fedora/setup9.png)
+
+* ### *If the greeter asks you to install fedora, make sure to remove the ISO: In the running VirtualBox instance, select *Devices* > *Optical Drives* > *Remove disk from virtual drive*. Then reboot again.
+* ### After reboot you will have a working Fedora VM. Congratulations!
 
 You'll be presented with a screen similar to this.
-
-![](figs/fedora_root_login.png)
-
+![](vbox-create-fedora/setup10.png)
 Connecting to the VM
 ----------------------
 The next step in the guide involves logging in as root via SSH.
@@ -128,5 +129,17 @@ Warning: Permanently added '[localhost]:22222' (ECDSA) to the list of known host
 root@localhost's password: (enter root password configured during install)
 [root@localhost ~]#
 ```
+* ### After logging in as root, create a new user for building "gitianuser"
+```
+[root@localhost ~]# useradd -m -s /bin/bash -d /home/gitianuser gitianuser
+[root@localhost ~]# passwd gitianuser
+Changing password for user gitianuser.
+New password: 
+Retype new password: 
+passwd: all authentication tokens updated successfully.
+[root@localhost ~]# echo "gitianuser ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
+[root@localhost ~]# 
+```
+
 
 Replace `root` with `gitianuser` to log in as user.
