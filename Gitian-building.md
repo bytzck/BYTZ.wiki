@@ -38,17 +38,17 @@ Alternatively, you can install one of the supported operating systems in a virtu
 
 Any kind of virtualization can be used, for example:
 - [VirtualBox](https://www.virtualbox.org/) (covered by this guide)
+- [VMWare](https://www.vmware.com) (covered by this guide)
 - [KVM](http://www.linux-kvm.org/page/Main_Page)
 - [LXC](https://linuxcontainers.org/), see also [Gitian host docker container](https://github.com/gdm85/tenku/tree/master/docker/gitian-bitcoin-host/README.md).
 
 Please refer to the following documents to set up the operating systems and Gitian.
 
-|                                    | Debian/Ubuntu                                                                              | Fedora                                                                                |
-| ---------------------------------: | :----------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------ |
-| Setup virtual machine (Virtualbox) | [Create Debian 11 VirtualBox](gitian-building-create-vm-debian)        | [Create Fedora VirtualBox](gitian-building-create-vm-fedora)     |
-| Setup virtual machine (VMWare)     | [Create Debian 11 VMWare](gitian-building-create-vm-debian-vmware)     | [Create Fedora VMWare](gitian-building-create-vm-fedora-vmware)  |
-| Setup Gitian                       | [Setup Gitian on Debian 11 (build for bionic)](gitian-building-setup-gitian-debian)       | [Setup Gitian on Fedora](gitian-building-setup-gitian-fedora)    |
-|                                    | [Setup Gitian on Ubuntu 18.04.1 (build for bionic)](gitian-building-setup-gitian-ubuntu) |                                                                                       |
+|                                    | Debian/Ubuntu                                                                            |
+| :--------------------------------- | :--------------------------------------------------------------------------------------- |
+| Setup virtual machine (Virtualbox) | [Create Debian 11 VirtualBox](gitian-building-create-vm-debian)                          |
+| Setup virtual machine (VMWare)     | [Create Debian 11 VMWare](gitian-building-create-vm-debian-vmware)     
+|                                    | [Setup Gitian on Ubuntu 18.04.1 (build for bionic)](gitian-building-setup-gitian-ubuntu) |
 
 ## Getting and building the inputs
 
@@ -65,7 +65,7 @@ offline.
 
 
 To build Bytz Core (for Linux, OS X and Windows) just follow the steps under 'perform
-Gitian builds' in [release-process.md](release-process#setup-and-perform-gitian-builds) in the Bytz repository.
+Gitian builds' in [release-process.md](release-process#setup-and-perform-gitian-builds).
 
 This may take some time as it will build all the dependencies needed for each descriptor.
 These dependencies will be cached after a successful build to avoid rebuilding them when possible.
@@ -135,6 +135,8 @@ So, if you use LXC:
 ```bash
 export PATH="$PATH":/path/to/gitian-builder/libexec
 export USE_LXC=1
+export LXC_BRIDGE="lxcbr0"
+
 cd /path/to/gitian-builder
 ./libexec/make-clean-vm --suite bionic --arch amd64
 
