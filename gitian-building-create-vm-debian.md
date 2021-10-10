@@ -143,7 +143,7 @@ This section will explain how to install Debian on the newly created VM.
 
 * ### Select "All files in one partition"
 
-![setup17](setup-debian/setup17.png)
+![setup17](setup-debian/setup17vb.png)
 
 * ### Select "Finish partitioning and write changes to disk"
 

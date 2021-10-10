@@ -18,10 +18,7 @@ First we need to set up dependencies. Type/paste the following in the terminal:
 su -
 <enter root password>
 apt-get -y install sudo git
-visudo
-add the following lines to the file on a new line
-gitianuser  ALL=(ALL:ALL) NOPASSWD:ALL
-hit ctl +x to exit
+echo 'gitianuser  ALL=(ALL:ALL) NOPASSWD:ALL' >> /etc/sudoers
 logout
 ```
 
@@ -60,6 +57,10 @@ git clone https://github.com/devrandom/gitian-builder.git
 git clone https://github.com/bytzcurrency/bytz
 git clone https://github.com/bytzcurrency/gitian.sigs.git
 git clone https://github.com/bytzcurrency/bytz-detached-sigs.git
+mkdir -p gitian-builder/inputs
+cd gitian-builder/inputs
+wget https://<url and path to MAC OSX SDK>//MacOSX10.11.sdk.tar.xz
+cd -
 ```
 
 Setting up the Gitian image
