@@ -60,9 +60,9 @@
 [Running Bytz](Doc_Running-Bytz)<br><br>
 
 **Gitian**<br><br>
-[Gitian Building](Gitian-building)<br><br>
-[Create Debian - VirtualBox](gitian-building-create-vm-debian)<br><br>
-[Create Debian - VMWare](gitian-building-create-vm-debian-vmware)<br><br>
+[[Gitian Building|Gitian-building]]<br><br>
+[[Create Debian - VirtualBox|gitian-building-create-vm-debian]]<br><br>
+[[Create Debian - VMWare|gitian-building-create-vm-debian-vmware]]<br><br>
 [Setup Gitian - Debian - VirtualBox](gitian-building-setup-gitian-debian)<br><br>
 [Setup Gitian - Debian - VMWare](gitian-building-setup-gitian-debian-vmware)<br><br>
 [Setup Gitian - Debian - Google Console](Gitian-building-setup-Gitian-Debian-Google-Console)<br><br>
