@@ -33,7 +33,7 @@ echo "%sudo ALL=NOPASSWD: /usr/bin/lxc-execute" >> /etc/sudoers.d/gitian-lxc
 # make sure that USE_LXC is always set when logging in as gitianuser,
 # and configure LXC BRIDGE interface
 echo 'export USE_LXC=1' >> /home/gitianuser/.profile
-echo 'export LXC_BRIDGE="lxcbr0"' >> /home/gitianuser/.profile
+echo 'export LXC_BRIDGE="br0"' >> /home/gitianuser/.profile
 sudo reboot
 ```
 
@@ -59,7 +59,7 @@ git clone https://github.com/bytzcurrency/gitian.sigs.git
 git clone https://github.com/bytzcurrency/bytz-detached-sigs.git
 mkdir -p gitian-builder/inputs
 cd gitian-builder/inputs
-wget https://<url and path to MAC OSX SDK>//MacOSX10.11.sdk.tar.xz
+wget https://<url and path to MAC OSX SDK>/MacOSX10.11.sdk.tar.xz
 cd -
 ```
 

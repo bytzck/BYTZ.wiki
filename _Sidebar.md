@@ -61,9 +61,9 @@
 
 **Gitian**<br><br>
 [Gitian Building](Gitian-building)<br><br>
-[Create VM - Debian](Gitian-building-create-VM-Debian)<br><br>
-[Create Debian VMWare](gitian-building-create-vm-debian-vmware)<br><br>
-[Setup Gitian - Debian](Gitian-building-setup-Gitian-Debian)<br><br>
+[Create Debian - VirtualBox](Gitian-building-create-VM-Debian)<br><br>
+[Create Debian - VMWare](gitian-building-create-vm-debian-vmware)<br><br>
+[Setup Gitian - Debian - VirtualBox](Gitian-building-setup-Gitian-Debian)<br><br>
 [Setup Gitian - Debian - VMWare](Gitian-building-setup-Gitian-Debian-VMware)<br><br>
 [Setup Gitian - Debian - Google Console](Gitian-building-setup-Gitian-Debian-Google-Console)<br><br>
 [Setup Gitian - Debian - Google Console - Create instance template](Gitian-building-setup-Gitian-Debian-Google-Console-Create-instance-template)<br><br>
