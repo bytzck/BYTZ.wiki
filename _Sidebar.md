@@ -15,7 +15,7 @@
 
 **Bytz Currency Token System - ATP**
 
-[[Atomic Token Protocol (ATP]] Overview|Atomic-Token-Protocol-the-Bytz-Currency-Token-System]]
+[[Atomic Token Protocol (ATP) Overview|Atomic-Token-Protocol-the-Bytz-Currency-Token-System]]
 <br><br>
 **Bytz Token system Basic Operations**
 <br><br>
