@@ -61,11 +61,10 @@
 [[Gitian Building|Gitian-building]]<br><br>
 [[Create Debian - VirtualBox|gitian-building-create-vm-debian]]<br><br>
 [[Create Debian - VMWare|gitian-building-create-vm-debian-vmware]]<br><br>
+[[Create Debian - Google Console|gitian-building-create-vm-debian-google-console]]
 [[Setup Gitian - Debian - VirtualBox|gitian-building-setup-gitian-debian]]<br><br>
 [[Setup Gitian - Ubuntu - VirtualBox|gitian-building-setup-gitian-ubuntu]]<br><br>
 [[Setup Gitian - Debian - Google Console|Gitian-building-setup-Gitian-Debian-Google-Console]]<br><br>
-[[Setup Gitian - Debian - Google Console - Create instance template|Gitian-building-setup-Gitian-Debian-Google-Console-Create-instance-template]]<br><br>
-[[Setup Gitian - Debian - Google Console - Create VM from template|Gitian-building-setup-Gitian-Debian-Google-Console-Create-VM-from-template]]<br><br>
 <br><br>Bytz
 
 **Developer-Documentation**<br><br>
