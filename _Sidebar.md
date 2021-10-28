@@ -19,7 +19,7 @@
 <br><br>
 **Bytz Token system Basic Operations**
 <br><br>
-[[Create new token|UseCase_-_Create-New-Token]]
+[[Create new token|UseCase-Create-New-Token]]
 <br><br>
 [[Send tokens|UseCases_tokens_Send-tokens.md]]
 <br><br>
