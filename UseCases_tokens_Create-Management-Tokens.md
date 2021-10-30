@@ -4,8 +4,6 @@
 
 ## Case "Create management tokens"
 
-**Scenario**: Create and distribute the XDM token according to the IEO
-
 **Feature**: Create the Management Tokens which enable regular token operations
 
 **Actor**: The Token Management Key owner
@@ -18,7 +16,7 @@ Before regular token operation is enabled, the following Management Tokens must 
 
 The creator of these two token groups:
 - performs a *token management creation transaction* to create the respective token groups, which gives him token authorities for the three token groups. 
-- mints 10 MGT, and 25 GVT
+- mints 500 MGT, and 71 GVT
 
 These two token groups have a ticker name, a full name and a website. Currently, the wallet only displays token group
 names when all fields are correctly specified: 
