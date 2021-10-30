@@ -1,7 +1,4 @@
-# Use Cases, Scenario’s, Walkthroughts - for tokens
-
-[back to main page](https://github.com/ionomy/ion/wiki/Tokens)
-
+# Use Cases, Scenario’s, Walkthroughs - for tokens
 ## Case "Create management tokens"
 
 **Feature**: Create the Management Tokens which enable regular token operations

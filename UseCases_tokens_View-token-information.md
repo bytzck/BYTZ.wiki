@@ -1,7 +1,4 @@
 # Use Cases, Scenario’s, Walkthroughts - for tokens
-
-[back to main page](https://github.com/bytzcurrency/bytz/wiki/)
-
 ## Case "View information related to a token group"
 
 **Scenario**: Perform basic operations with tokens

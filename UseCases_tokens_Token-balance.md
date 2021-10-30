@@ -1,7 +1,4 @@
 # Use Cases, Scenario’s, Walkthroughts - for tokens
-
-[back to main page](https://github.com/ionomy/ion/wiki/Tokens)
-
 ## Case "Token balances"
 
 **Scenario**: Perform basic operations with tokens

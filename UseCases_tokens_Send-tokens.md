@@ -1,7 +1,4 @@
 # Use Cases, Scenario’s, Walkthroughts - for tokens
-
-[back to main page](https://github.com/ionomy/ion/wiki/Tokens)
-
 ## Case "Send tokens"
 
 **Scenario**: Perform basic operations with tokens
