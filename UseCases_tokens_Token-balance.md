@@ -97,4 +97,4 @@ $ gettokenbalance bytzreg1zw0tzp0x05szcvhq68gyh9d6v5zhc652q2r8al8dk3r8vauxj3vqsx
 
 **Related use cases**:
 
-- Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
+- Case "[View information related to a token group](UseCases_tokens_View-token-information)"

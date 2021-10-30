@@ -150,7 +150,7 @@ $ generate 1
 ```
 
 Verify that the correct amount of tokens have been created using the `token balance` command. 
-See the case [Find token authorities](UseCases_tokens_Find-token-authorities.md) for more detailed information on this command.
+See the case [Find token authorities](UseCases_tokens_Find-token-authorities) for more detailed information on this command.
 
 **Postconditions**:
 
@@ -162,10 +162,10 @@ See the case [Find token authorities](UseCases_tokens_Find-token-authorities.md)
 
 **Related use cases**:
 
-- Case "[Access Management Tokens](UseCases_regtest_Access-Token-Management-Key.md)
-- Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability.md)"
-- Case "[Send tokens](UseCases_tokens_Send-tokens.md)"
-- Case "[Token balance](UseCases_tokens_Token-balance.md)"
-- Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
-- Case "[Find token authorities](UseCases_tokens_Find-token-authorities.md)"
+- Case "[Access Management Tokens](UseCases_regtest_Access-Token-Management-Key)
+- Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability)"
+- Case "[Send tokens](UseCases_tokens_Send-tokens)"
+- Case "[Token balance](UseCases_tokens_Token-balance)"
+- Case "[View information related to a token group](UseCases_tokens_View-token-information)"
+- Case "[Find token authorities](UseCases_tokens_Find-token-authorities)"
 - Case "Create a list with addresses that receive masternode payouts and the related MN's uptime"

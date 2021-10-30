@@ -15,7 +15,7 @@ When sending tokens, a user needs to specify the tokengroup ID, the recipient IO
 creator can specify how many decimals after the decimal separator he wants for his token group. DarkMatter for example knows a 13
 decimal precision after the decimal separator.
 - The tokengroup ID is a unique identifier that is linked to a token group. For more information on linking tokengroup ID's to token names
-and token tickers, see the case "[View information related to a token group](UseCases_tokens_View-token-information.md)".
+and token tickers, see the case "[View information related to a token group](UseCases_tokens_View-token-information)".
 
 The command to use is: `sendtoken [TOKENGROUPID] [IONADDRESS] [AMOUNT]`
 
@@ -61,4 +61,4 @@ e96f3474f717df79e49f4343d56d454fda79f8c4f3b04e3ecf6073219dbcd3b
 
 **Related use cases**:
 
-- Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
+- Case "[View information related to a token group](UseCases_tokens_View-token-information)"
