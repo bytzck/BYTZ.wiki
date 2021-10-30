@@ -39,7 +39,7 @@
 <br><br>
 **Create and distribute the GVT token for starting a GVN**
 <br><br>
-[[Create Management Tokens|UseCases_tokens_Create-Management-Tokens.md]]
+[[Create Management Tokens|UseCases_tokens_Create-Management-Tokens]]
 <br><br>
 [[Drop token mint capability|UseCases_tokens_Drop-token-mint-capability.md]]
 <br><br>
