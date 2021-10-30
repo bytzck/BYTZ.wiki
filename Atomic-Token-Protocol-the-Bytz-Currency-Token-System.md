@@ -19,7 +19,7 @@ References:
 
 For the technical principles underlying ION Group Tokenization, the above documentation is used as our standard.
 
-THe BYTZ developers fine tuned, extended and customized the Group Tokenization implementation. This documentation aims to support the BYTZ community in:
+The BYTZ developers fine tuned, extended and customized the Group Tokenization implementation. This documentation aims to support the BYTZ community in:
 - Using the BYTZ group token system
 - Creating additional tests as part of the development process
 - Finding new use cases that need development support
@@ -27,21 +27,21 @@ THe BYTZ developers fine tuned, extended and customized the Group Tokenization i
 ## Scenario's
 
 ### Perform basic operations with tokens
-- Case "[Send tokens](UseCases_tokens_Send-tokens.md)"
-- Case "[Token balance](UseCases_tokens_Token-balance.md)"
-- Case "[View information related to a token group](UseCases_tokens_View-token-information.md)"
+- Case "[Send tokens](UseCases_tokens_Send-tokens)"
+- Case "[Token balance](UseCases_tokens_Token-balance)"
+- Case "[View information related to a token group](UseCases_tokens_View-token-information)"
 - Case "[Create new token](https://github.com/ionomy/ion/wiki/UseCase-Create-New-Token)"
 
 ### Testing tokens on regtest
 
-- Case "[Start Regtest](UseCases_regtest_Start-regtest.md)"
-- Case "[Access Management Tokens](UseCases_regtest_Access-Token-Management-Key.md)
+- Case "[Start Regtest](UseCases_regtest_Start-regtest)"
+- Case "[Access Management Tokens](UseCases_regtest_Access-Token-Management-Key)
 
 ### Token group management
-- Case "[Key rotation with token authorities](UseCases_tokens_Key-rotation-with-token-authorities.md)"
+- Case "[Key rotation with token authorities](UseCases_tokens_Key-rotation-with-token-authorities)"
 
 ### Create and distribute the GVT tokens
 
-- Case "[Create Management Tokens](UseCases_tokens_Create-Management-Tokens.md)"
-- Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability.md)"
-- Case "[Find token authorities](UseCases_tokens_Find-token-authorities.md)"
+- Case "[Create Management Tokens](UseCases_tokens_Create-Management-Tokens)"
+- Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability)"
+- Case "[Find token authorities](UseCases_tokens_Find-token-authorities)"
