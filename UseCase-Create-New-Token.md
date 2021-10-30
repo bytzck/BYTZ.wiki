@@ -1,44 +1,9 @@
 # Creating a new token.
-
-### Generate a new wallet address to receive XDM
-```
-$ getnewaddress
-
-g7hdTS73rTb8HB1NUB9aicaUm6vvWDGg8t
-```
-
-**Send that address at least 1 XDM and at least 0.1 ION for fees and token attachment**
-
-### Verify token balance
-```
-$ gettokenbalance
-
-  {
-   "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
-    "ticker": "XDM",
-    "name": "DarkMatter",
-    "balance": "100.0000000000000"
-  },
-```
-### Get token info for XDM 
-```
-$ tokeninfo groupid tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj
-
-{
-  "groupIdentifier": "tion1zv08wr3jqdyqp03vwhq6v4jccyzxqvc0vlyacfcpmtmxuygj2fgsszyfkxj",
-  "txid": "9e071b2647f40f937b9f688a16a7e5919106e12fb344a1cf7ec63c76e1be62c7",
-  "ticker": "XDM",
-  "name": "DarkMatter",
-  "decimalPos": 13,
-  "URL": "https://raw.githubusercontent.com/ioncoincore/ATP-descriptions/master/ION-testnet-XDM.json",
-   "status": [
-}
-```
 ### Create Token 
 
 The syntax for creating a new token is as follows: 
 
-`$ configuretoken  [TICKER] [NAME] [DECIMALPOS] [URL] [DOCUMENTHASH]` 
+`$ configuretoken  [TICKER] [NAME] [DECIMALPOS] [URL] [DOCUMENTHASH] [true|false]` 
 
 In our example we are creating a test token with the following attributes
 
