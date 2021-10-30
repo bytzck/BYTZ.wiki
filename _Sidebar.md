@@ -21,11 +21,11 @@
 <br><br>
 [[Create new token|UseCase-Create-New-Token]]
 <br><br>
-[[Send tokens|UseCases_tokens_Send-tokens.md]]
+[[Send tokens|UseCases_tokens_Send-tokens]]
 <br><br>
-[[Token balance|UseCases_tokens_Token-balance.md]]
+[[Token balance|UseCases_tokens_Token-balance]]
 <br><br>
-[[View token information|UseCases_tokens_View-token-information.md]]
+[[View token information|UseCases_tokens_View-token-information]]
 <br><br>
 **Testing Bytz tokens on regtest**
 <br><br>
