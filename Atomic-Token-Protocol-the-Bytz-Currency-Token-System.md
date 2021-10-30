@@ -19,8 +19,8 @@ References:
 
 For the technical principles underlying ION Group Tokenization, the above documentation is used as our standard.
 
-ION developers fine tuned, extended and customized the Group Tokenization implementation. This documentation aims to support the ION community in:
-- Using the ION group token system
+THe BYTZ developers fine tuned, extended and customized the Group Tokenization implementation. This documentation aims to support the BYTZ community in:
+- Using the BYTZ group token system
 - Creating additional tests as part of the development process
 - Finding new use cases that need development support
 
@@ -40,7 +40,7 @@ ION developers fine tuned, extended and customized the Group Tokenization implem
 ### Token group management
 - Case "[Key rotation with token authorities](UseCases_tokens_Key-rotation-with-token-authorities.md)"
 
-### Create and distribute the XDM token according to the IEO
+### Create and distribute the GVT tokens
 
 - Case "[Create Management Tokens](UseCases_tokens_Create-Management-Tokens.md)"
 - Case "[Drop mint capability](UseCases_tokens_Drop-token-mint-capability.md)"
