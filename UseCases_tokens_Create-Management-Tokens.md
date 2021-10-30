@@ -50,7 +50,7 @@ The command to create a management token group is: `configuremanagementtoken [TI
 Next, you need to mint the actual management tokens.
 
 We'll send the tokens and the token authorities to a locally generated new address. Note that the tokens and token authorities can be sent to any address when they are minted.
-You'll need to use the `groupIdentifier` returned by the `managementtoken new` command or the `tokeninfo list` command (e.g., `bytzreg1zwnr8g4amts82we3csqeyxnxka7atwtzj6xh2utyajhg9fdd4dhqskff0ys`), and you'll need a recipient ION address (the output of the `getnewaddress` command, e.g. `TkhfncwgMnzDqD4W14UVLgYxebuUbWuHWm`) to mint the tokens.
+You'll need to use the `groupIdentifier` returned by the `tokeninfo list` command (e.g., `bytzreg1zwnr8g4amts82we3csqeyxnxka7atwtzj6xh2utyajhg9fdd4dhqskff0ys`), and you'll need a recipient ION address (the output of the `getnewaddress` command, e.g. `TkhfncwgMnzDqD4W14UVLgYxebuUbWuHWm`) to mint the tokens.
 
 Enter the following commands on regtest:
 
@@ -70,7 +70,7 @@ $ getnewaddress
 TkhfncwgMnzDqD4W14UVLgYxebuUbWuHWm
 
 # Mint 500 Management tokens
-$ minttoken bytzreg1zw9jh8lv0hs7hlngjqfm7ekqa6m0phnmslf7fllv44lam6p9yhuqs4gfgk8 TkhfncwgMnzDqD4W14UVLgYxebuUbWuHWm 500
+$ minttoken bytzreg1zw9jh8lv0hs7hlngjqfm7ekqa6m0phnmslf7fllv44lam6p9yhuqs4gfgk8 TkhfncwgMnzDqD4W14UVLgYxebuUbWuHWm 500.0000
 
 # Generate a new regtest block
 $ generate 1

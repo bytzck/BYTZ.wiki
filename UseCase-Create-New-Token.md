@@ -55,67 +55,62 @@ In our example we are creating a test token with the following attributes
 **URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.
 **Document Hash:** Hash of json file from the URL link.
 
-### Preview your token
-```
-$ configuretoken HULK HulkToken 0 https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json 367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a
-
-{
-  "xdm_available": "100.0000000000000",
-  "xdm_needed": "0.5000000000000",
-  "group_identifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar",
-  "ticker": "HULK",
-  "name": "HulkToken",
-  "decimalpos": 0,
-  "documenturl": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
-  "documenthash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a",
-   "status": [
- ]
-}
-```
-**If everything looks correct, create your token by adding *true* to the configuretoken command**
+** Create your token **
 ```
 $ configuretoken HULK HulkToken 0 https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json 367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a true
-
 {
-  "groupIdentifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar",
-  "transaction": "680d43bf3e5e7cadd5664651193e9323c65bcba0b6f7a446fede3352e4945101"
+  "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
+  "transaction": "0ba881d184889f2e734a3426e245556e9ffb77debfe5acf7db5be5e036c583fd"
 }
+$ generate 1
 ```
 ### Verify token creation
 ```
-$ tokeninfo groupid tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dya
+$ tokeninfo groupid bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk
+[
+  {
+    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
+    "specification": {
+      "ticker": "HULK",
+      "name": "HulkToken",
+      "metadata_url": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
+      "metadata_hash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a",
+      "decimal_pos": 0
+    }
+  }
+]
 
-{
-  "groupIdentifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar"
-  "txid": "680d43bf3e5e7cadd5664651193e9323c65bcba0b6f7a446fede3352e4945101",
-  "ticker": "HULK",
-  "name": "HulkToken",
-  "decimalPos": 0,
-  "URL": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
-   "documentHash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a"
-   "status": [
-  ]
-}
 ```
 
 ### Find Authority Token address
 
 ```
-$ scantokens start tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar
-
-{  
-  "txid": "8fd6e71a36b3ac720763d6f353c4c375cb87576ae958c89268f7e0c046a094aa",  
-  "vout": 1,  
-  "address": "gLYtsYw1JhvAQPJTejLc7PvAGBbVaWM28F",  
-  "scriptPubKey": "2091db324699a8b1c0502fee10aa5494ca69ad5a9300da252c6c6214d6a6667d000800000000000000fcb6757576a914c2df1b997c0446ece03f97b250453788ccb391f188ac",  
-  "ION_amount": 0.00000001,  
-  "token_authorities": "mint melt child rescript subgroup configure",  
-  "height": 6079  
+$ scantokens start bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk
+{
+  "success": true,
+  "searched_items": 552,
+  "unspents": [
+    {
+      "txid": "0ba881d184889f2e734a3426e245556e9ffb77debfe5acf7db5be5e036c583fd",
+      "vout": 0,
+      "address": "TgkvvSMABZd2KCskKNPVKg8Sn8Ltuxbgfd",
+      "scriptPubKey": "20af560edcb53f5fc36ae1a1c6d422b7507b6067ee7e4e3b9764459a5dec0c8400083a000000000000feb6757576a91451b97c30bf38034fd3c9b384e8abb2ae86c0648088ac",
+      "amount": 0.00000001,
+      "amountSat": 1,
+      "tokenType": "authority",
+      "tokenAuthorities": "mint melt child rescript subgroup configure",
+      "height": 312
+    }
+  ],
+  "total_tokenValue": "0",
+  "total_tokenValueSat": 0.00000000,
+  "total_tokenAuthorities": "mint melt child rescript subgroup configure"
 }
+
 ```
 The authority address is auto-created in the token creation process. 
 
-In this case the Authority Address of HULK is: `gLYtsYw1JhvAQPJTejLc7PvAGBbVaWM28F`
+In this case the Authority Address of HULK is: `TgkvvSMABZd2KCskKNPVKg8Sn8Ltuxbgfd`
 
 It is best to back up the private key of this address in order to ensure you don't lose access to the authority token
 
@@ -130,14 +125,14 @@ Create an address to received minted tokens
 ```
 $ getnewaddress HULK
 
-g2sUr1EGMfmSqSXWDGXw3kESJLNSUEsR6D
+TcurrjJcVQNF22pWN35BryVqRyPdeB6Tzo
 ```
 
 Send the mint command using the Group ID of your created token, the address we just created, followed by the amount of tokens you would like to mint
 ```
-$ minttoken tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar g2sUr1EGMfmSqSXWDGXw3kESJLNSUEsR6D 100000  
+$ minttoken bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk TcurrjJcVQNF22pWN35BryVqRyPdeB6Tzo 100000  
 
-8fd6e71a36b3ac720763d6f353c4c375cb87576ae958c89268f7e0c046a094aa
+b07f48e32a5c90b97d4ba1b6dc762f0bea539f8841cd1b7b5a132c98e7bd915a
 ```
 A TXid (transaction ID) means the transaction was valid and coins were minted, wait for 1 confirmation on the tx.
 
@@ -147,11 +142,11 @@ A TXid (transaction ID) means the transaction was valid and coins were minted, w
 $ gettokenbalance
 
 {
-  "groupIdentifier": "tion1zwgakvjxnx5trszs9lhpp2j5jn9xnt26jvqd5ffvd33pf44xve7sqg8dyar",
-  "ticker": "HULK"
-  "name": "HulkToken",
-  "balance": "100000",
-  "authorities": "mint melt child rescript subgroup configure"
+    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
+    "ticker": "HULK",
+    "name": "HulkToken",
+    "balance": "100000",
+    "authorities": "mint melt child rescript subgroup configure"
 }
 ```
 
