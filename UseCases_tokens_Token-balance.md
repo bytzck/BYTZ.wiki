@@ -9,7 +9,7 @@
 
 **Summary**:
 
-The wallet's per-token balance can be retrieved with the command: `token balance (TOKENGROUPID) (IONADDRESS)`. If a wallet contains token authorities, the per-token total set of authorities is included in the output. the total of the token authorities available in the wallet. The list can be limited by tokengroup or by tokengroup and ION address.
+The wallet's per-token balance can be retrieved with the command: `token balance (TOKENGROUPID) (BYTZADDRESS)`. If a wallet contains token authorities, the per-token total set of authorities is included in the output. the total of the token authorities available in the wallet. The list can be limited by tokengroup or by tokengroup and BYTZ address.
 
 **Preconditions**: 
 

@@ -32,12 +32,7 @@ No preconditions to use this command.
 _Look up the token group information of GVT_
 
 ```
-$ 
-14:46:09
-tokeninfo all
-
-
-14:46:09
+$ tokeninfo all
 [
   {
     "groupID": "bytzreg1zuz0rawv",
@@ -103,7 +98,7 @@ $ tokeninfo groupid bytzreg1zw0tzp0x05szcvhq68gyh9d6v5zhc652q2r8al8dk3r8vauxj3vq
 
 ```
 
-- The `tokeninfo all` command also returns the special case of the ION native token.
+- The `tokeninfo all` command also returns the special case of the BYTZ native token.
 - Tickers and token names provided through the command line are case insensitive.
 
 **Postconditions**:

@@ -9,15 +9,15 @@
 
 **Summary**:
 
-When sending tokens, a user needs to specify the tokengroup ID, the recipient ION address and the amount of tokens to send. (At the moment, coin control isn't implemented.)
+When sending tokens, a user needs to specify the tokengroup ID, the recipient BYTZ address and the amount of tokens to send. (At the moment, coin control isn't implemented.)
 
-- While the precision of regular ION transactions is 8 decimals after the decimal separator (which is the same as with Bitcoin), a token
+- While the precision of regular BYTZ transactions is 8 decimals after the decimal separator (which is the same as with Bitcoin), a token
 creator can specify how many decimals after the decimal separator he wants for his token group. DarkMatter for example knows a 13
 decimal precision after the decimal separator.
 - The tokengroup ID is a unique identifier that is linked to a token group. For more information on linking tokengroup ID's to token names
 and token tickers, see the case "[View information related to a token group](UseCases_tokens_View-token-information)".
 
-The command to use is: `sendtoken [TOKENGROUPID] [IONADDRESS] [AMOUNT]`
+The command to use is: `sendtoken [TOKENGROUPID] [BYTZADDRESS] [AMOUNT]`
 
 **Preconditions**: 
 
