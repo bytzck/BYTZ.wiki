@@ -30,7 +30,7 @@ The BYTZ developers fine tuned, extended and customized the Group Tokenization i
 - Case "[Send tokens](UseCases_tokens_Send-tokens)"
 - Case "[Token balance](UseCases_tokens_Token-balance)"
 - Case "[View information related to a token group](UseCases_tokens_View-token-information)"
-- Case "[Create new token](https://github.com/ionomy/ion/wiki/UseCase-Create-New-Token)"
+- Case "[Create new token](UseCase-Create-New-Token)"
 
 ### Testing tokens on regtest
 
