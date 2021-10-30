@@ -120,4 +120,4 @@ Token creation process is complete.
 
 ### Related Use Cases 
 
-[Use Cases - Send Tokens](https://github.com/ionomy/ion/wiki/UseCases_tokens_Send-tokens.md) 
+[Use Cases - Send Tokens](UseCases_tokens_Send-tokens)
