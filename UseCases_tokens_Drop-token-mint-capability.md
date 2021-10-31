@@ -166,22 +166,28 @@ $ droptokenauthorities bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vp
   "authorities_former": "mint melt child rescript subgroup configure",
   "authorities_new": "melt child rescript subgroup"
 }
-
+$ generate 1
 ```
 
 _Verify the new authorities_
 To verify that there are no token mint authorities for HULK on the blockchain, run the scan command again:
 ```
-$ 
-11:58:09
-scantokens start bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk
-
-
-11:58:09
+$ scantokens start bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk
 {
   "success": true,
-  "searched_items": 562,
+  "searched_items": 566,
   "unspents": [
+    {
+      "txid": "a5aba64119db7a669c2c7cfc1930d301bc442fb8d9766b52cfd648db798b7509",
+      "vout": 0,
+      "address": "Tnh1cTYxZF8tGKoenLGGgJ3YPa42ZgzJK5",
+      "scriptPubKey": "20af560edcb53f5fc36ae1a1c6d422b7507b6067ee7e4e3b9764459a5dec0c84000800000000000000bcb6757576a91492cc7db22c3267aa8d056502fd74bfad2e146f0988ac",
+      "amount": 0.00000001,
+      "amountSat": 1,
+      "tokenType": "authority",
+      "tokenAuthorities": "melt child rescript subgroup",
+      "height": 315
+    },
     {
       "txid": "fe96f3474f717df79e49f4343d56d454fda79f8c4f3b04e3ecf6073219dbcd3b",
       "vout": 0,
@@ -205,22 +211,11 @@ scantokens start bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgq
       "tokenAmount": "99877",
       "tokenAmountSat": 99877,
       "height": 314
-    },
-    {
-      "txid": "b07f48e32a5c90b97d4ba1b6dc762f0bea539f8841cd1b7b5a132c98e7bd915a",
-      "vout": 1,
-      "address": "Tnh1cTYxZF8tGKoenLGGgJ3YPa42ZgzJK5",
-      "scriptPubKey": "20af560edcb53f5fc36ae1a1c6d422b7507b6067ee7e4e3b9764459a5dec0c84000800000000000000feb6757576a91492cc7db22c3267aa8d056502fd74bfad2e146f0988ac",
-      "amount": 0.00000001,
-      "amountSat": 1,
-      "tokenType": "authority",
-      "tokenAuthorities": "mint melt child rescript subgroup configure",
-      "height": 313
     }
   ],
   "total_tokenValue": "100000",
   "total_tokenValueSat": 0.00100000,
-  "total_tokenAuthorities": "mint melt child rescript subgroup configure"
+  "total_tokenAuthorities": "melt child rescript subgroup"
 }
 
 ```
