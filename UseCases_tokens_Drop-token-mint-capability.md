@@ -2,7 +2,7 @@
 
 ## Case "Drop token mint capability"
 
-**Scenario**: Create and distribute the XDM token according to the IEO
+**Scenario**: Drop token authorities
 
 **Feature**: Dropping token authorities
 
