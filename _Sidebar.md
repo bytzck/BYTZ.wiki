@@ -31,7 +31,7 @@
 <br><br>
 [[Start regtest|UseCases_regtest_Start-regtest]]
 <br><br>
-[[Access Token Management Key|UseCases_regtest_Access-Token-Management-Key.md]]
+[[Access Token Management Key|UseCases_regtest_Access-Token-Management-Key]]
 <br><br>
 **Bytz Token group management**
 <br><br>
