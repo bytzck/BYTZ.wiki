@@ -68,7 +68,7 @@ $ bytz-cli -regtest=1 getnetworkinfo
   "incrementalfee": 0.00001000,
   "localaddresses": [
     {
-      "address": "10.0.3.1",
+      "address": "x.x.x.x",
       "port": 47526,
       "score": 1
     },
