@@ -10,7 +10,7 @@
 
 **Summary**:
 
-Unlike with the ION native tokens (ION and xION), user tokens cannot be created through staking. However, when one has the correct
+Unlike with the BYTZ native token (BYTZ), user tokens cannot be created through staking. However, when one has the correct
 authority (a 'mint authority' for that specific token), a user can create new user tokens through direct minting using the `minttoken` command.
 
 When creating a new token group (see e.g. [Create management tokens](UseCases_tokens_Create-Management-Tokens)), the token creator receives
