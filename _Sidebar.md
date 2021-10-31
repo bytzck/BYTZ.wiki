@@ -29,7 +29,7 @@
 <br><br>
 **Testing Bytz tokens on regtest**
 <br><br>
-[[Start regtest|UseCases_regtest_Start-regtest.md]]
+[[Start regtest|UseCases_regtest_Start-regtest]]
 <br><br>
 [[Access Token Management Key|UseCases_regtest_Access-Token-Management-Key.md]]
 <br><br>
