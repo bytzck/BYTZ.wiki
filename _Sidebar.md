@@ -41,7 +41,7 @@
 <br><br>
 [[Create Management Tokens|UseCases_tokens_Create-Management-Tokens]]
 <br><br>
-[[Drop token mint capability|UseCases_tokens_Drop-token-mint-capability.md]]
+[[Drop token mint capability|UseCases_tokens_Drop-token-mint-capability]]
 <br><br>
 [[Find token authorities|UseCases_tokens_Find-token-authorities.md]]
 <br><br>

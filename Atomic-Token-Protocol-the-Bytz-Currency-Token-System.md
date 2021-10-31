@@ -24,7 +24,7 @@ The BYTZ developers fine tuned, extended and customized the Group Tokenization i
 - Creating additional tests as part of the development process
 - Finding new use cases that need development support
 
-## Scenario's
+## Scenarios
 
 ### Perform basic operations with tokens
 - Case "[Send tokens](UseCases_tokens_Send-tokens)"
