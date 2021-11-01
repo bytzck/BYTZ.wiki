@@ -124,7 +124,7 @@ $ listtokenauthorities bytzreg1zw0tzp0x05szcvhq68gyh9d6v5zhc652q2r8al8dk3r8vauxj
 
 _List the token authorities that are available in the wallet_
 
-The command to show the total available tokens and token authorities in the wallet is `token balance (TOKENGROUPID) (BYTZADDRESS)`.
+The command to show the total available tokens and token authorities in the wallet is `gettokenbalance (TOKENGROUPID) (BYTZADDRESS)`.
 
 ```
 $ gettokenbalance
