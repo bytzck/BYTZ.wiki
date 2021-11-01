@@ -153,7 +153,7 @@ $ gettokenbalance
 ]
 ```
 
-The command shows us that our wallet has authorities for 3 different token groups, and that we do not hold mint authorities for the 2 of those
+The command shows us that our wallet has authorities for 3 different token groups, and that we do not hold mint authorities for the 1 of those
 token groups. (Use the `scantokens` command to find out if there are other wallets that hold more token authorities).
 
 **Postconditions**:
