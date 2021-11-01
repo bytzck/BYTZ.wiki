@@ -43,7 +43,7 @@
 <br><br>
 [[Drop token mint capability|UseCases_tokens_Drop-token-mint-capability]]
 <br><br>
-[[Find token authorities|UseCases_tokens_Find-token-authorities.md]]
+[[Find token authorities|UseCases_tokens_Find-token-authorities]]
 <br><br>
 **General FAQ**<br><br>
 [[HOWTO: Backup my wallet and its data|How-to_backup-my-wallet-and-its-data]]<br><br>
