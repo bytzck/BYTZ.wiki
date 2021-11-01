@@ -46,7 +46,7 @@
 [[Find token authorities|UseCases_tokens_Find-token-authorities]]
 <br><br>
 **General FAQ**<br><br>
-[[HOWTO: Backup my wallet and its data|How-to_backup-my-wallet-and-its-data]]<br><br>
+[[HOWTO: Backup my wallet and its data|How-to-backup-my-wallet-and-its-data]]<br><br>
 [[HOWTO: Backup Bytz coin blockchain database|How-to_backup-ION-coin-blockchain-database]]<br><br>
 [[HOWTO: Export private Keys from Bytz Qt|How-to_export-private-keys-from-Bytz-Qt]]<br><br>
 [[HOWTO: Import private key to Bytz 2.0 Wallet|How-to_Import-private-key-to-Bytz-Wallet]]<br><br>
