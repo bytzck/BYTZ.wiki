@@ -35,7 +35,7 @@
 <br><br>
 **Bytz Token group management**
 <br><br>
-[[Key rotation with token authorities|UseCases_tokens_Key-rotation-with-token-authorities.md]]
+[[Key rotation with token authorities|UseCases_tokens_Key-rotation-with-token-authorities]]
 <br><br>
 **Create and distribute the GVT token for starting a GVN**
 <br><br>
