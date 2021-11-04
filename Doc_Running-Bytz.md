@@ -53,7 +53,7 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -syncmempool|Sync mempool from other nodes on start (default: 1)|
 ||  -sysperms|Create new files with system default permissions, instead of umask 077 (only effective with disabled wallet functionality)|
 ||  -version|Print version and exit|
-||Connection options:|||
+|**Connection options:**|||
 ||  -addnode=\<ip>|Add a node to connect to and attempt to keep the connection open (see the `addnode` RPC command help for more info). This option can be specified multiple times to add multiple nodes.|
 ||  -allowprivatenet| Allow RFC1918 addresses to be relayed and connected to (default: 0)|
 ||  -banscore=\<n>|Threshold for disconnecting misbehaving peers (default: 100)|
@@ -89,7 +89,7 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -upnp|Use UPnP to map the listening port (default: 0)|
 ||  -whitebind=\<addr>|Bind to given address and whitelist peers connecting to it. Use [host]:port notation for IPv6|
 ||  -whitelist=\<IP address or network>| Whitelist peers connecting from the given IP address (e.g. 1.2.3.4) or CIDR notated network (e.g. 1.2.3.0/24). Can be specified multiple times. Whitelisted peers cannot be DoS banned and their transactions are always relayed, even if they are already in the mempool, useful e.g. for a gateway|
-||Indexing options:||
+|**Indexing options:**|||
 ||  -addressindex| Maintain a full address index, used to query for the balance, txids and unspent outputs for addresses (default: 0)|
 ||  -reindex| Rebuild chain state and block index from the blk*.dat files on disk|
 ||  -reindex-chainstate| Rebuild chain state from the currently indexed blocks|
@@ -109,7 +109,7 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -statsns=\<ns>|Specify additional namespace prefix (default: )|
 ||  -statsperiod=\<seconds>|Specify the number of seconds between periodic measurements (default: 60)|
 ||  -statsport=\<port>|Specify statsd port (default: 8125)|
-||Wallet options:||
+|**Wallet options:**|||
 ||  -createwalletbackups=\<n>|Number of automatic wallet backups (default: 10)|
 ||  -disablewallet|Do not load the wallet and disable wallet RPC calls|
 ||  -instantsendnotify=\<cmd>|Execute command when a wallet InstantSend transaction is successfully locked (%s in cmd is replaced by TxID)|
@@ -146,7 +146,7 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -coinjoinrounds=\<n>| Use N separate masternodes for each denominated input to mix funds (2-16, default: 4)|
 ||  -coinjoinsessions=\<n>|Use N separate masternodes in parallel to mix funds (1-10, default: 4)|
 ||  -enablecoinjoin|Enable use of CoinJoin for funds stored in this wallet (0-1, default: 0)|
-||ZeroMQ notification options:||
+|**ZeroMQ notification options:**|||
 ||  -zmqpubhashblock=\<address>|Enable publish hash block in \<address>|
 ||  -zmqpubhashgovernanceobject=\<address>|Enable publish hash of governance objects (like proposals) in \<address>
 ||  -zmqpubhashgovernancevote=\<address>|Enable publish hash of governance votes in \<address>|
@@ -159,7 +159,7 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -zmqpubrawrecoveredsig=\<address>|Enable publish raw recovered signatures (recovered by LLMQs) in \<address>|
 ||  -zmqpubrawtx=\<address>|Enable publish raw transaction in \<address>|
 ||  -zmqpubrawtxlock=\<address>|Enable publish raw transaction (locked via InstantSend) in \<address>|
-||Debugging/Testing options:||
+|**Debugging/Testing options:**|||
 ||  -debug=\<category>|Output debugging information (default: 0, supplying \<category> is optional). If \<category> is not supplied or if \<category> = 1, output all debugging information. \<category> can be: net, tor, mempool, http, bench, zmq, db, rpc, estimatefee, addrman, selectcoins, reindex, cmpctblock, rand, prune, proxy, mempoolrej, libevent, coindb, qt, leveldb, chainlocks, gobject, instantsend, keepass, llmq, llmq-dkg, llmq-sigs, mnpayments, mnsync, coinjoin, spork, netconn, zerocoin, staking, token.|
 ||  -debugexclude=\<category>|Exclude debugging information for a category. Can be used in conjunction with -debug=1 to output debug logs for all categories except one or more specified categories.|
 ||  -disablegovernance|Disable governance validation (0-1, default: 0)|
@@ -181,7 +181,7 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -sporkaddr=\<bytzaddress>|Override spork address. Only useful for regtest and devnet. Using this on mainnet or testnet will ban you.|
 ||  -sporkkey=\<privatekey>|Set the private key to be used for signing spork messages.|
 ||  -uacomment=\<cmt>|Append comment to the user agent string|
-||Chain selection options:||
+|**Chain selection options:**|||
 ||  -devnet=\<name>|Use devnet chain with provided name|
 ||  -testnet|Use the test chain|
 ||Node relay options:||
@@ -191,13 +191,13 @@ These commands are accurate as of BYTZ Core version **v0.2.0.1-[2f804c7d5]()**.
 ||  -minrelaytxfee=\<amt>|Fees (in BYTZ/kB) smaller than this are considered zero fee for relaying, mining and transaction creation (default: 0.0001)|
 ||  -whitelistforcerelay|Force relay of transactions from whitelisted peers even if they violatelocal relay policy (default: 1)
 ||  -whitelistrelay|Accept relayed transactions received from whitelisted peers even when not relaying transactions (default: 1)|
-||Block creation options:||
+|**Block creation options:**|||
 ||  -blockmaxsize=\<n>|Set maximum block size in bytes (default: 2000000)|
 ||  -blockmintxfee=\<amt>|Set lowest fee rate (in BYTZ/kB) for transactions to be included in block creation. (default: 0.00001)|
 ||  -bytzstake=\<n>|Enable or disable staking functionality for BYTZ inputs (0-1, default: 1)|
 ||  -reservebalance=\<n>|Keep the specified amount available for spending at all times (default: 0)|
 ||  -staking=\<n>|Enable staking functionality (0-1, default: 1)|
-||RPC server options:||
+|**RPC server options:**|||
 ||  -rest|Accept public REST requests (default: 0)|
 ||  -rpcallowip=\<ip>|Allow JSON-RPC connections from specified source. Valid for \<ip> are a single IP (e.g. 1.2.3.4), a network/netmask (e.g. 1.2.3.4/255.255.255.0) or a network/CIDR (e.g. 1.2.3.4/24). This option can be specified multiple times|
 ||  -rpcauth=\<userpw>|Username and hashed password for JSON-RPC connections. The field \<userpw> comes in the format: \<USERNAME>:\<SALT>$\<HASH>. A canonical python script is included in share/rpcuser. The client then connects normally using the rpcuser=\<USERNAME>/rpcpassword=\<PASSWORD> pair of arguments. This option can be specified multiple times|
