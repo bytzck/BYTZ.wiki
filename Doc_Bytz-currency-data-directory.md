@@ -131,7 +131,7 @@ This section may be of use to you if you wish to send a friend the blockchain, a
 *debug.log
 **May contain IP addresses and transaction ID's. It may be safely deleted.
 *database/ folder
-**This should only exist when ion-qt is currently running. It contains information (BDB state) relating to your wallet.
+**This should only exist when bytz-qt is currently running. It contains information (BDB state) relating to your wallet.
 *peers.dat
 **Unknown whether this contains personally identifiable data. It may be safely deleted.
 
