@@ -4,8 +4,8 @@ Table of Contents
 -----------------
 - [Linux Quickstart](#linux-quickstart)
 - [Command-line arguments](#command-line-arguments)
-- [Bytz.conf Configuration File](#ionconf-configuration-file)
-- [Sample Bytz.conf](#sample-ionconf)
+- [Bytz.conf Configuration File](#bytzconf-configuration-file)
+- [Sample Bytz.conf](#sample-bytzconf)
 - [Platforms](#platforms)
   - [Windows](#windows)
     - [Start automatically](#start-automatically)
