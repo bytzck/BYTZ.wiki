@@ -49,7 +49,7 @@ Start BYTZ, now you will see all the files are created in the new data directory
 
 By default BYTZ will put its data here:
 
-    ~/.ioncoin/
+    ~/.bytzcoin/
 
 You need to do a "ls -a" to see directories that start with a dot.
 
@@ -86,8 +86,6 @@ An overview of these is in [files.md](https://github.com/bytzcurrency/BYTZ/blob/
   -  Statistics used to estimate fees and priorities. Saved just before program shutdown, and read in at startup.
 - budget.dat
   -  Stores data for budget objects
-- masternode.conf
-  -  Contains configuration settings for remote masternodes
 - mncache.dat
   -  Stores data for masternode list
 - mnpayments.dat
