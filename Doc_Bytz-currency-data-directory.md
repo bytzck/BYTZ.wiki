@@ -72,7 +72,7 @@ An overview of these is in [files.md](https://github.com/bytzcurrency/BYTZ/blob/
 - .lock
   - BYTZ data directory lock file
 - bytz.conf [optional]
-  - Contains [configuration options](Running-BYTZ#bytzconf-configuration-file).
+  - Contains [configuration options](Doc_Running-BYTZ#bytzconf-configuration-file).
 - __db._xxx_
   - Used by BDB
 - db.log
