@@ -7,18 +7,18 @@ The syntax for creating a new token is as follows:
 
 In our example we are creating a test token with the following attributes
 
-**Name:** RegtestToken  
-**Ticker:** RTTOK 
-**Decimal Positions:** 0  
-**URL:** https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json
-**Docment Hash:** bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250   
+**Name:** RegtestToken<br>
+**Ticker:** RTTOK <br>
+**Decimal Positions:** 0  <br>
+**URL:** https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json<br>
+**Document Hash:** bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250<br>
 
 
-**Name:** Max 30 characters.
-**Ticker:** Max 10 characters.
-**Decimal positions:** Max 16. (More positions after the decimal separator means less positions before the decimal separator, with a maximum of 18 for both together.)
-**URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.
-**Document Hash:** Hash of json file from the URL link using encodetokenmetadata
+**Name:** Max 30 characters.<br>
+**Ticker:** Max 10 characters.<be>
+**Decimal positions:** Max 16. (More positions after the decimal separator means less positions before the decimal separator, with a maximum of 18 for both together.)<br>
+**URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.<br>
+**Document Hash:** Hash of json file from the URL link using encodetokenmetadata<br>
 
 ** Create your token **
 Generate the metadata for your token
