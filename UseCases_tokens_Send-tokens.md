@@ -27,19 +27,20 @@ The command to use is: `sendtoken [TOKENGROUPID] [BYTZADDRESS] [AMOUNT]`
 
 If you do not know the tokengroup ID of the token you want to send, one way to find the tokengroup ID:
 ```
-$ tokeninfo ticker HULK
+$ tokeninfo ticker RTTOK
 [
   {
-    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
+    "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
     "specification": {
-      "ticker": "HULK",
-      "name": "HulkToken",
-      "metadata_url": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
-      "metadata_hash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a",
+      "ticker": "RTTOK",
+      "name": "RegtestToken",
+      "metadata_url": "https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json",
+      "metadata_hash": "bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250",
       "decimal_pos": 0
     }
   }
 ]
+
 
 ```
 **Additional options for finding groupid of tokens**  
@@ -49,9 +50,8 @@ $ tokeninfo ticker HULK
 Send the token:
 ```
 # Send 123 HULK to address TvmCNkpRjY7S52FcPKcqGkdVd4mtFbvxhp
-$ sendtoken bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk TvmCNkpRjY7S52FcPKcqGkdVd4mtFbvxhp 123
-e96f3474f717df79e49f4343d56d454fda79f8c4f3b04e3ecf6073219dbcd3b
-
+$ sendtoken bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp TmNTKUGQkxXgVMExrcMpAHZwEXXEVCMKoh 123
+a31bfb18a180826a55ada789f705aaaa57ccc01770ec45175441bc0c89dbd553
 ```
 
 **Postconditions**:
