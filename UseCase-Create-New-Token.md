@@ -7,25 +7,35 @@ The syntax for creating a new token is as follows:
 
 In our example we are creating a test token with the following attributes
 
-**Name:** HulkToken  
-**Ticker:** HULK  
+**Name:** RegtestToken  
+**Ticker:** RTTOK 
 **Decimal Positions:** 0  
-**URL:** https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json  
-**Docment Hash:** 367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a   
+**URL:** https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json\
+**Docment Hash:** bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250   
 
 
 **Name:** Max 30 characters.
 **Ticker:** Max 10 characters.
 **Decimal positions:** Max 16. (More positions after the decimal separator means less positions before the decimal separator, with a maximum of 18 for both together.)
 **URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.
-**Document Hash:** Hash of json file from the URL link.
+**Document Hash:** Hash of json file from the URL link using encodetokenmetadata
 
 ** Create your token **
+Generate the metadata for your token
 ```
-$ configuretoken HULK HulkToken 0 https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json 367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a true
+encodetokenmetadata "{\"atp\":{\"version\":1,\"type\":\"regular\"},\"ticker\":\"RTTOK\",\"name\":\"Regtest_Token\",\"chain\":\"BYTZ.regtest\",\"summary\":\"Regtest token. For Test Only.\", \"description\":\"For testing on regtest\",\"creator\":\"bytzck\",\"external_url\":\"https://github.com/bytzcurrency/bytz\",\"attributes_url\":\"https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json\"}"
+
 {
-  "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
-  "transaction": "0ba881d184889f2e734a3426e245556e9ffb77debfe5acf7db5be5e036c583fd"
+  "hash": "bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250",
+  "hex_data": "7b0a202022617470223a207b0a2020202276657273696f6e223a20312c0a2020202274797065223a2022726567756c6172220a20207d2c0a2020227469636b6572223a20225254544f4b222c0a2020226e616d65223a2022526567746573745f546f6b656e222c0a202022636861696e223a20224259545a2e72656774657374222c0a20202273756d6d617279223a20225265677465737420746f6b656e2e20466f722054657374204f6e6c792e222c0a2020226465736372697074696f6e223a2022466f722074657374696e67206f6e2072656774657374222c0a2020226372656174configuretoken RTTOK RegtestToken 0 https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250 true6f72223a20226279747a636b222c0a20202265787465726e616c5f75726c223a202268747470733a2f2f6769746875622e636f6d2f6279747a63757272656e63792f6279747a222c0a202022617474726962757465735f75726c223a202268747470733a2f2f6769746875622e636f6d2f6279747a63757272656e63792f4154502d6465736372697074696f6e732f626c6f622f6d61696e2f726567746573742f746573745f746f6b656e5f312e6a736f6e220a207d"
+}
+```
+
+```
+$ configuretoken RTTOK RegtestToken 0 https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250 true
+{
+  "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
+  "transaction": "e698e9801e21b487a56a3ed6a5dbfed9e1bcce91a23b25e0f15088313dda236f"
 }
 $ generate 1
 ```
@@ -34,48 +44,46 @@ $ generate 1
 $ tokeninfo groupid bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk
 [
   {
-    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
+    "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
     "specification": {
-      "ticker": "HULK",
-      "name": "HulkToken",
-      "metadata_url": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
-      "metadata_hash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a",
+      "ticker": "RTTOK",
+      "name": "RegtestToken",
+      "metadata_url": "https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json",
+      "metadata_hash": "bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250",
       "decimal_pos": 0
     }
   }
 ]
-
 ```
 
 ### Find Authority Token address
 
 ```
-$ scantokens start bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk
+$ scantokens start bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp
 {
   "success": true,
-  "searched_items": 552,
+  "searched_items": 559,
   "unspents": [
     {
-      "txid": "0ba881d184889f2e734a3426e245556e9ffb77debfe5acf7db5be5e036c583fd",
+      "txid": "e698e9801e21b487a56a3ed6a5dbfed9e1bcce91a23b25e0f15088313dda236f",
       "vout": 0,
-      "address": "TgkvvSMABZd2KCskKNPVKg8Sn8Ltuxbgfd",
-      "scriptPubKey": "20af560edcb53f5fc36ae1a1c6d422b7507b6067ee7e4e3b9764459a5dec0c8400083a000000000000feb6757576a91451b97c30bf38034fd3c9b384e8abb2ae86c0648088ac",
+      "address": "ToUnTGw6jJirXPrVFTvFieigDzmMJae1K3",
+      "scriptPubKey": "206aff79ca5d9585d5c04b6b91c730ec106db2d9cded377363cf6b77acd198bd00082e000000000000feb6757576a9149b74a427280ee8eec0d9f8384825144bfcde412288ac",
       "amount": 0.00000001,
       "amountSat": 1,
       "tokenType": "authority",
       "tokenAuthorities": "mint melt child rescript subgroup configure",
-      "height": 312
+      "height": 314
     }
   ],
   "total_tokenValue": "0",
   "total_tokenValueSat": 0.00000000,
   "total_tokenAuthorities": "mint melt child rescript subgroup configure"
 }
-
 ```
 The authority address is auto-created in the token creation process. 
 
-In this case the Authority Address of HULK is: `TgkvvSMABZd2KCskKNPVKg8Sn8Ltuxbgfd`
+In this case the Authority Address of RTTOK is: `ToUnTGw6jJirXPrVFTvFieigDzmMJae1K3`
 
 It is best to back up the private key of this address in order to ensure you don't lose access to the authority token
 
@@ -88,16 +96,16 @@ The syntax for minting tokens is as follows:
 
 Create an address to received minted tokens
 ```
-$ getnewaddress HULK
+$ getnewaddress RTTOK
+TxGaeEmrXx7xvWsBVz1fcKTcmQj7ScuMko
 
-TcurrjJcVQNF22pWN35BryVqRyPdeB6Tzo
 ```
 
 Send the mint command using the Group ID of your created token, the address we just created, followed by the amount of tokens you would like to mint
 ```
-$ minttoken bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk TcurrjJcVQNF22pWN35BryVqRyPdeB6Tzo 100000  
+$ minttoken bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp TxGaeEmrXx7xvWsBVz1fcKTcmQj7ScuMko 10000
+66b4880f044319264e9cf30e13070e5fd7d0b70e3df6908f2785cb163c1dbdea
 
-b07f48e32a5c90b97d4ba1b6dc762f0bea539f8841cd1b7b5a132c98e7bd915a
 ```
 A TXid (transaction ID) means the transaction was valid and coins were minted, wait for 1 confirmation on the tx.
 
@@ -105,12 +113,11 @@ A TXid (transaction ID) means the transaction was valid and coins were minted, w
 
 ```
 $ gettokenbalance
-
 {
-    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
-    "ticker": "HULK",
-    "name": "HulkToken",
-    "balance": "100000",
+    "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
+    "ticker": "RTTOK",
+    "name": "RegtestToken",
+    "balance": "10000",
     "authorities": "mint melt child rescript subgroup configure"
 }
 ```
