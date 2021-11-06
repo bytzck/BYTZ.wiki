@@ -20,7 +20,7 @@ In our example we are creating a test token with the following attributes
 **URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.<br>
 **Document Hash:** Hash of json file from the URL link using encodetokenmetadata<br>
 
-** Create your token **
+**Create your token**
 Generate the metadata for your token
 ```
 encodetokenmetadata "{\"atp\":{\"version\":1,\"type\":\"regular\"},\"ticker\":\"RTTOK\",\"name\":\"Regtest_Token\",\"chain\":\"BYTZ.regtest\",\"summary\":\"Regtest token. For Test Only.\", \"description\":\"For testing on regtest\",\"creator\":\"bytzck\",\"external_url\":\"https://github.com/bytzcurrency/bytz\",\"attributes_url\":\"https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json\"}"
