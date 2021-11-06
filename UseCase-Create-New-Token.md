@@ -10,7 +10,7 @@ In our example we are creating a test token with the following attributes
 **Name:** RegtestToken  
 **Ticker:** RTTOK 
 **Decimal Positions:** 0  
-**URL:** https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json\
+**URL:** https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json
 **Docment Hash:** bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250   
 
 
