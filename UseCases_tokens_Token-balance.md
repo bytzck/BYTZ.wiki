@@ -29,10 +29,10 @@ $ gettokenbalance
     "authorities": "mint melt child rescript subgroup configure"
   },
   {
-    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
-    "ticker": "HULK",
-    "name": "HulkToken",
-    "balance": "100000",
+    "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
+    "ticker": "RTTOK",
+    "name": "RegtestToken",
+    "balance": "10000",
     "authorities": "mint melt child rescript subgroup configure"
   },
   {
@@ -45,7 +45,7 @@ $ gettokenbalance
 ]
 ```
 
-This wallet holds 500 MGT, 71 GVT, full authority HULK, and balance of 100000 HULK
+    This wallet holds 500 MGT, 71 GVT, full authority RTTOK, and balance of 100000 RTTOK
 
 If you want to retrieve the token group info connected to the tokengroup ID returned by the token balance command, use the
 `tokeninfo groupid` command:

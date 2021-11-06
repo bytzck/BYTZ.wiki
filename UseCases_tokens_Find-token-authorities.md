@@ -128,29 +128,28 @@ The command to show the total available tokens and token authorities in the wall
 
 ```
 $ gettokenbalance
-[
   {
-    "groupID": "bytzreg1zw0tzp0x05szcvhq68gyh9d6v5zhc652q2r8al8dk3r8vauxj3vqsxstc84",
-    "ticker": "GVT",
-    "name": "GuardianValidator",
-    "balance": "71",
+    "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
+    "ticker": "RTTOK",
+    "name": "RegtestToken",
+    "balance": "10000",
     "authorities": "mint melt child rescript subgroup configure"
   },
   {
-    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
-    "ticker": "HULK",
-    "name": "HulkToken",
-    "balance": "100000",
-    "authorities": "melt child rescript subgroup"
-  },
-  {
-    "groupID": "bytzreg1zvjns3w2h5mxcz3pg24whdyhygkcdgerqjzk86n7uzfu6u8nry3qsuwdydt",
+    "groupID": "bytzreg1zvkmxhdnss58dfscfvzv8fwx0v2m9cl2xsaqdr9zkq7avpet234qsghc0a9",
     "ticker": "MGT",
     "name": "Management",
     "balance": "500.0000",
     "authorities": "mint melt child rescript subgroup configure"
+  },
+  {
+    "groupID": "bytzreg1zd5aj2480egxnj28563swhpzj0g0hhg3jmqgk2t9stwhdfa52rvqs979j3y",
+    "ticker": "GVT",
+    "name": "GuardianValidator",
+    "balance": "71",
+    "authorities": "melt child rescript subgroup"
   }
-]
+
 ```
 
 The command shows us that our wallet has authorities for 3 different token groups, and that we do not hold mint authorities for the 1 of those

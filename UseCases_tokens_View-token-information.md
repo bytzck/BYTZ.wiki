@@ -69,12 +69,12 @@ $ tokeninfo all
     }
   },
   {
-    "groupID": "bytzreg1zwh4vrkuk5l4lsm2uxsud4pzkag8kcr8aelyuwuhv3ze5h0vpjzqqgqpjtk",
+    "groupID": "bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp",
     "specification": {
-      "ticker": "HULK",
-      "name": "HulkToken",
-      "metadata_url": "https://raw.githubusercontent.com/CeForce/hulktoken/master/hulk.json",
-      "metadata_hash": "367750e31cb276f5218c013473449c9e6a4019fed603d045b51e25f5db29283a",
+      "ticker": "RTTOK",
+      "name": "RegtestToken",
+      "metadata_url": "https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/test_token_1.json",
+      "metadata_hash": "bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250",
       "decimal_pos": 0
     }
   }
