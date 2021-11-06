@@ -15,7 +15,7 @@ In our example we are creating a test token with the following attributes
 
 
 **Name:** Max 30 characters.<br>
-**Ticker:** Max 10 characters.<be>
+**Ticker:** Max 10 characters.<br>
 **Decimal positions:** Max 16. (More positions after the decimal separator means less positions before the decimal separator, with a maximum of 18 for both together.)<br>
 **URL:** Link to the json file containing the token information, including summary and contact (follow the link above to see example of json format). Maxiumum URL length is 98.<br>
 **Document Hash:** Hash of json file from the URL link using encodetokenmetadata<br>
