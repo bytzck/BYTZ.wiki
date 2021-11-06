@@ -49,7 +49,7 @@ $ tokeninfo ticker RTTOK
 
 Send the token:
 ```
-# Send 123 HULK to address TvmCNkpRjY7S52FcPKcqGkdVd4mtFbvxhp
+# Send 123 RTTOK to address TmNTKUGQkxXgVMExrcMpAHZwEXXEVCMKoh
 $ sendtoken bytzreg1zd4077w2tk2ct4wqfd4er3esasgxmvkeehknwumrea4h0tx3nz7sqta2cgp TmNTKUGQkxXgVMExrcMpAHZwEXXEVCMKoh 123
 a31bfb18a180826a55ada789f705aaaa57ccc01770ec45175441bc0c89dbd553
 ```
