@@ -47,7 +47,7 @@ Create a second .json file with the suffix `_attributes.json`
   }
 }
 ```
-## Encode the metadata
+### Encode the metadata
 ```
 $ encodetokenmetadata "{\"atp\":{\"version\":1,\"type\":\"regular\"},\"ticker\":\"RTTOK\",\"name\":\"Regtest_Token\",\"chain\":\"BYTZ.regtest\",\"description\":\"Regtest token. For Test Only.\", \"description\":\"For testing on regtest\",\"creator\":\"bytzck\",\"external_url\":\"https://github.com/bytzcurrency/BYTZ/wiki\",\"attributes_url\":\"https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/{id}.json\"}"
 {
@@ -55,7 +55,7 @@ $ encodetokenmetadata "{\"atp\":{\"version\":1,\"type\":\"regular\"},\"ticker\":
   "hex_data": "7b0a202022617470223a207b0a2020202276657273696f6e223a20312c0a2020202274797065223a2022726567756c6172220a20207d2c0a2020227469636b6572223a20225254544f4b222c0a2020226e616d65223a2022526567746573745f546f6b656e222c0a202022636861696e223a20224259545a2e72656774657374222c0a2020226465736372697074696f6e223a20225265677465737420746f6b656e2e20466f722054657374204f6e6c792e222c0a2020226465736372697074696f6e223a2022466f722074657374696e67206f6e2072656774657374222c0a20202263726561746f72223a20226279747a636b222c0a20202265787465726e616c5f75726c223a202268747470733a2f2f6769746875622e636f6d2f6279747a63757272656e63792f4259545a2f77696b69222c0a202022617474726962757465735f75726c223a202268747470733a2f2f6769746875622e636f6d2f6279747a63757272656e63792f4154502d6465736372697074696f6e732f626c6f622f6d61696e2f726567746573742f7b69647d2e6a736f6e220a207d"
 }
 ```
-
+### Create the token
 ```
 $ configuretoken RTTOK RegtestToken 0 https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/{id}.json 6ae6f5ddbecb7148a5547ef7f7ad43c625a00f4ae9d623dd4b6febf3c2f005db true
 {
@@ -65,7 +65,7 @@ $ configuretoken RTTOK RegtestToken 0 https://github.com/bytzcurrency/ATP-descri
 $ generate 1
 ```
 You now need to rename your .json files to `<groupid>.json` and `<groupid._attributes.json`, in this example `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7.json` and `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json`. As well you need to edit  `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json` and replace `<fill out later with groupid>` with `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7` in this example
-### Verify token creation
+## Verify token creation
 ```
 $ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7
   {
@@ -80,8 +80,7 @@ $ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mh
   }
 ]
 ```
-### Find Authority Token address
-
+## Find Authority Token address
 ```
 $ scantokens start bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7
 {
@@ -132,7 +131,7 @@ $ minttoken bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7 
 ```
 A TXid (transaction ID) means the transaction was valid and coins were minted, wait for 1 confirmation on the tx.
 
-### Verify your minted balance
+## Verify your minted balance
 
 ```
 $ gettokenbalance
@@ -147,6 +146,6 @@ $ gettokenbalance
 ]
 ```
 Token creation process is complete. 
-### Related Use Cases 
+## Related Use Cases 
 
 [Use Cases - Send Tokens](UseCases_tokens_Send-tokens)
