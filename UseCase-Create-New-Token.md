@@ -112,7 +112,7 @@ In this case the Authority Address of RTTOK is: `ToUnTGw6jJirXPrVFTvFieigDzmMJae
 It is best to back up the private key of this address in order to ensure you don't lose access to the authority token
 
 ## Mint Tokens
-Minting tokens will cost a further 0.5 XDM (at time of writing). The maximum amount coin tokens you can mint is determined by the
+The maximum amount coin tokens you can mint is determined by the
 decimal position set during token configuration: the total number of decimal positions before and after the decimal separator is max 18.
 The syntax for minting tokens is as follows:
 
