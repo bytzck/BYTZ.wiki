@@ -216,7 +216,7 @@ importprivkey| "privkey" ( "label" ) ( rescan )| Adds a private key (as returned
 importprunedfunds||Imports funds without rescan. Corresponding address or script must previously be included in wallet. Aimed towards pruned wallets. The end-user is responsible to import additional transactions that subsequently spend the imported outputs or rescan after the point in the blockchain the transaction is included.|Y
 importpubkey| "pubkey" ( "label" rescan )|Adds a public key (in hex) that can be watched as if it were in your wallet but cannot be used to spend. Requires a new wallet backup.|N
 importwallet| "filename"| Imports keys from a wallet dump file (see dumpwallet). | Y
-keepass| \<genkey|init|setpassphrase>||N
+keepass| \<genkey\|init\|setpassphrase>|generate, initialize and set passphrase for keepass module|N
 keypoolrefill| ( newsize )|Fills the keypool|Y
 listaccounts| (Deprecated To use this command, start bytzd with -deprecatedrpc=accounts)|Returns Object that has account names as keys, account balances as values.|N
 listaddressbalances| ( minamount )|Lists addresses of this wallet and their balances|N
