@@ -121,8 +121,8 @@ quorum|getrecsig|Get a recovered signature|N
 quorum|isconflicting|Test if a conflict exists|N
 quorum|selectquorum|Return the quorum that would/should sign a request|N
 quorum|getdata|Request quorum data from other masternodes in the quorum|N
-verifychainlock| "blockHash" "signature" ( blockHeight )||
-verifyislock| "id" "txid" "signature" ( maxHeight )||
+verifychainlock| "blockHash" "signature" ( blockHeight )|Test if a quorum signature is valid for a ChainLock.|N
+verifyislock| "id" "txid" "signature" ( maxHeight )|Test if a quorum signature is valid for an InstantSend Lock|N
 == Generating ==
 generate |nblocks ( maxtries )|Mine up to nblocks blocks immediately (before the RPC call returns) to an address in the wallet.|N
 generatetoaddress| nblocks address (maxtries)|Mine blocks immediately to a specified address (before the RPC call returns)|N
