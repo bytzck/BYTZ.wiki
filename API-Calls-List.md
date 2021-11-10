@@ -235,7 +235,7 @@ move| (Deprecated. To use this command, start bytzd with -deprecatedrpc=accounts
 removeprunedfunds| "txid"|Deletes the specified transaction from the wallet. Meant for use with pruned wallets and as a companion to importprunedfunds. This will affect wallet balances.|Y
 rescanblockchain| ("start_height") ("stop_height")|Rescan the local blockchain for wallet related transactions.|N
 sendfrom| (Deprecated. To use this command, start bytzd with -deprecatedrpc=accounts)|(use sendtoaddress). Sent an amount from an account to a bytz address. Requires wallet passphrase to be set with walletpassphrase call.|Y
-sendmany| "" {"address":amount,...} ( minconf addlocked "comment" ["address",...] subtractfeefrom ||use_is use_cj conf_target "estimate_mode")|Send multiple times. Amounts are double-precision floating point numbers|Y
+sendmany| "" {"address":amount,...} ( minconf addlocked "comment" ["address",...] subtractfeefrom \|use_is use_cj conf_target "estimate_mode")|Send multiple times. Amounts are double-precision floating point numbers|Y
 sendtoaddress| "address" amount ( "comment" "comment_to" subtractfeefromamount use_is use_cj conf_target "estimate_mode")|Send an amount to a given address.|Y
 setaccount| (Deprecated. To use this command, start bytzd with -deprecatedrpc=accounts)|Sets the account associated with the given address.|N
 setstakesplitthreshold| value|This will set the output size of your stakes to never be below this number|N
