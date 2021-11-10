@@ -91,7 +91,7 @@ spork|"command"||
 spork|show|The value of the specific spork with the name SPORK_NAME|N
 spork|active|'true' for time-based sporks if spork is active and 'false' otherwise|N
 spork|SPORK_NAME spork_value| set SPORK_NAME to start at spork_value block|N
-voteraw|\<mn-collateral-tx-hash> \<mn-collateral-tx-index> \<governance-hash> \<vote-signal> [yes|no|abstain] \<time> \<vote-sig>|Compile and relay a governance vote with provided external signature instead of signing vote internally|N
+voteraw|\<mn-collateral-tx-hash> \<mn-collateral-tx-index> \<governance-hash> \<vote-signal> [yes\|no\|abstain] \<time> \<vote-sig>|Compile and relay a governance vote with provided external signature instead of signing vote internally|N
 uptime||Returns the total uptime of the server.|N
 == Evo ==
 bls| "command" ...|
