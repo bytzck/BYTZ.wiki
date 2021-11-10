@@ -185,8 +185,7 @@ signmessagewithprivkey| "privkey" "message"|Sign a message with the private key 
 validateaddress| "address"| Return information about the given bytz address. | N
 verifymessage| "address" "signature" "message"| Verify a signed message. | N
 == Wallet ==
-abandontransaction| "txid"|Mark in-wallet transaction "txid" as abandoned This will mark this transaction and all its in-wallet descendants as abandoned which will allow
-for their inputs to be respent.  It can be used to replace "stuck" or evicted transactions. It only works on transactions which are not included in a block and are not currently in the mempool. It has no effect on transactions which are already abandoned.|Y
+abandontransaction| "txid"|Mark in-wallet transaction "txid" as abandoned This will mark this transaction and all its in-wallet descendants as abandoned which will allow for their inputs to be respent.  It can be used to replace "stuck" or evicted transactions. It only works on transactions which are not included in a block and are not currently in the mempool. It has no effect on transactions which are already abandoned.|Y
 abortrescan||Stops current wallet rescan triggered by an RPC call, e.g. by an importprivkey call.|N
 addmultisigaddress| nrequired ["key",...] ( "label" ) | Add a nrequired-to-sign multisignature address to the wallet. Each key is a ION address or hex-encoded public key. If 'account' is specified, assign address to that account. | Y/N
 autocombinedust| enable ( threshold ) | Wallet will automatically monitor for any coins with value below the threshold amount, and combine them if they reside with the same ION address. | Y
