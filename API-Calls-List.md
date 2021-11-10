@@ -243,7 +243,7 @@ settxfee| amount|Set the transaction fee per kB. Overwrites the paytxfee paramet
 signmessage| "address" "message"|Sign a message with the private key of an address|N
 signrawtransactionwithwallet| "hexstring" ( [{"txid":"id","vout":n,"scriptPubKey":"hex","redeemScript":"hex"},...] sighashtype )|Sign inputs for raw transaction (serialized, hex-encoded). The second optional argument (may be null) is an array of previous transaction outputs that this transaction depends on but may not yet be in the block chain.|Y
 unloadwallet| ( "wallet_name" )|Unloads the wallet referenced by the request endpoint otherwise unloads the wallet specified in the argument. Specifying the wallet name on a wallet endpoint is invalid.|Y
-upgradetohd| ( "mnemonic" "mnemonicpassphrase" "walletpassphrase" )||
+upgradetohd| ( "mnemonic" "mnemonicpassphrase" "walletpassphrase" )|Upgrades non-HD wallets to HD. Warning: You will need to make a new backup of your wallet after setting the HD wallet mnemonic.| Y
 walletlock||Removes the wallet encryption key from memory, locking the wallet. After calling this method, you will need to call walletpassphrase again before being able to call any methods which require the wallet to be unlocked.|Y
 walletpassphrase| "passphrase" timeout ( stakingonly )|Stores the wallet decryption key in memory for 'timeout' seconds. This is needed prior to performing transactions related to private keys such as sending bytzs|N
 walletpassphrasechange| "oldpassphrase" "newpassphrase"|hanges the wallet passphrase from 'oldpassphrase' to 'newpassphrase'.|Y
