@@ -189,7 +189,7 @@ abandontransaction| "txid"|Mark in-wallet transaction "txid" as abandoned This w
 abortrescan||Stops current wallet rescan triggered by an RPC call, e.g. by an importprivkey call.|N
 addmultisigaddress| nrequired ["key",...] ( "label" ) | Add a nrequired-to-sign multisignature address to the wallet. Each key is a ION address or hex-encoded public key. If 'account' is specified, assign address to that account. | Y/N
 autocombinedust| enable ( threshold ) | Wallet will automatically monitor for any coins with value below the threshold amount, and combine them if they reside with the same ION address. | Y
-backupwallet| "destination" Safely copies wallet.dat to destination, which can be a directory or a path with filename. | N
+backupwallet| "destination" | Safely copies wallet.dat to destination, which can be a directory or a path with filename. | N
 createwallet| "wallet_name"|Creates and loads a new wallet.|N
 dumphdinfo||Returns an object containing sensitive private info about this HD wallet.|Y
 dumpprivkey| "address"| Reveals the private key corresponding to 'address'. | Y
