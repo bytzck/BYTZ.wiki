@@ -113,7 +113,7 @@ It is best to back up the private key of this address in order to ensure you don
 
 ## Sign the Token Metadata
 
-Now that we have the Authority address we can sign the Token Metadata
+Now that we have the Authority address we can sign the Token Metadata using the `hex_data` from the `encodetokenmetadata` command
 
 `$ signtokenmetadata [hex_data] [creation_address]`
 ```
