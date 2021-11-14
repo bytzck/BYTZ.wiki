@@ -11,7 +11,7 @@ In our example we are creating a test token with the following attributes
 **Ticker:** RTTOK <br>
 **Decimal Positions:** 0  <br>
 **URL:** https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/{id}.json<br>
-**Document Hash:** bbcec1b365e12371997dd8ab0c968a7f571da96772da9ed481f65b08571ef250<br>
+**Document Hash:** 6ae6f5ddbecb7148a5547ef7f7ad43c625a00f4ae9d623dd4b6febf3c2f005db<br>
 
 
 **Name:** Max 30 characters.<br>
@@ -43,7 +43,7 @@ Create a second .json file with the suffix `_attributes.json`
   "atp": {
     "version": 1,
     "type": "attributes",
-    "metadata_signature": "<fill out later with groupid>"
+    "metadata_signature": "<fill out later with metadata hash>"
   }
 }
 ```
@@ -64,7 +64,7 @@ $ configuretoken RTTOK RegtestToken 0 https://github.com/bytzcurrency/ATP-descri
 }
 $ generate 1
 ```
-You now need to rename your .json files to `<groupid>.json` and `<groupid._attributes.json`, in this example `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7.json` and `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json`. As well you need to edit  `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json` and replace `<fill out later with groupid>` with `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7` in this example
+You now need to rename your .json files to `<groupid>.json` and `<groupid._attributes.json`, in this example `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7.json` and `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json`. As well you need to edit  `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json` and replace `<fill out later with metadata hash>` with `6ae6f5ddbecb7148a5547ef7f7ad43c625a00f4ae9d623dd4b6febf3c2f005db` in this example
 ## Verify token creation
 ```
 $ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7
