@@ -65,9 +65,10 @@ $ configuretoken RTTOK RegtestToken 0 https://github.com/bytzcurrency/ATP-descri
 $ generate 1
 ```
 You now need to rename your .json files to `<groupid>.json` and `<groupid._attributes.json`, in this example `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7.json` and `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json`. As well you need to edit  `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json` and replace `<fill out later with metadata hash>` with `6ae6f5ddbecb7148a5547ef7f7ad43c625a00f4ae9d623dd4b6febf3c2f005db` in this example
-## Verify token creation
+## Verify token creation and find token creation address
 ```
-$ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7
+$ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7 true
+[
   {
     "groupID": "bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7",
     "specification": {
@@ -76,33 +77,14 @@ $ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mh
       "metadata_url": "https://github.com/bytzcurrency/ATP-descriptions/blob/main/regtest/{id}.json",
       "metadata_hash": "6ae6f5ddbecb7148a5547ef7f7ad43c625a00f4ae9d623dd4b6febf3c2f005db",
       "decimal_pos": 0
+    },
+    "creation": {
+      "txid": "8b25695ba1cd23f71708e2def26cb41fec7b8bf62c65f79204719a53a780def7",
+      "blockhash": "8efca3facf1a965da3ad562a813790f42aeb3e96b9d8acc3acf0078a986902ce",
+      "address": "TbnaEBNWziW5LRJsEKRsdujtJmctovEZcc"
     }
   }
 ]
-```
-## Find Authority Token address
-```
-$ scantokens start bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7
-{
-  "success": true,
-  "searched_items": 597,
-  "unspents": [
-    {
-      "txid": "8b25695ba1cd23f71708e2def26cb41fec7b8bf62c65f79204719a53a780def7",
-      "vout": 0,
-      "address": "TbnaEBNWziW5LRJsEKRsdujtJmctovEZcc",
-      "scriptPubKey": "20fcc34566fb25ed548a83b20371b1dad48d4993367969663657ba34955cd6ee00082b000000000000feb6757576a9141b3069de98323211e2a1a9360b83e3d133c5e5a188ac",
-      "amount": 0.00000001,
-      "amountSat": 1,
-      "tokenType": "authority",
-      "tokenAuthorities": "mint melt child rescript subgroup configure",
-      "height": 328
-    }
-  ],
-  "total_tokenValue": "0",
-  "total_tokenValueSat": 0.00000000,
-  "total_tokenAuthorities": "mint melt child rescript subgroup configure"
-}
 
 ```
 The authority address is auto-created in the token creation process. 
@@ -134,7 +116,6 @@ Create an address to received minted tokens
 $ getnewaddress RTTOK
 Texv1WE9YQxuxVmunagsP1pPnybUGGVHmJ
 ```
-
 Send the mint command using the Group ID of your created token, the address we just created, followed by the amount of tokens you would like to mint
 ```
 $ minttoken bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7 Texv1WE9YQxuxVmunagsP1pPnybUGGVHmJ 10000
