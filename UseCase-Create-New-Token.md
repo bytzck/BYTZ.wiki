@@ -66,6 +66,7 @@ $ generate 1
 ```
 You now need to rename your .json files to `<groupid>.json` and `<groupid._attributes.json`, in this example `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7.json` and `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json`. As well you need to edit  `bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7_attributes.json` and replace `<fill out later with metadata hash>` with `6ae6f5ddbecb7148a5547ef7f7ad43c625a00f4ae9d623dd4b6febf3c2f005db` in this example
 ## Verify token creation and find token creation address
+To get the token creation address, add `true` to the `tokeninfo` command
 ```
 $ tokeninfo groupid  bytzreg1z07vx3txlvj764y2sweqxud3mt2g6jvnxeukje3k27arf92u6mhqq82jcl7 true
 [
