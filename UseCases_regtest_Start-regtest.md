@@ -89,8 +89,8 @@ BYTZ server stopping
 $ bytzd -regtest=1 -debug=1 -daemon=1
 BYTZ server starting
 
-# Mine 260 blocks on Regtest, bringing the chain to the PoS phase.
-$ bytz-cli -regtest=1 generate 280
+# Mine 300 blocks on Regtest, bringing the chain to the PoS phase.
+$ bytz-cli -regtest=1 generate 300
 
 ```
 
