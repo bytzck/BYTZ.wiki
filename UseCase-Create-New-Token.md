@@ -1,4 +1,6 @@
 # Creating a new token.
+## NOTE: Before creating a regular token the Management Tokens must be available:
+**See [Create Management Tokens](UseCases_tokens_Create-Management-Tokens)**
 ### Create Token 
 
 The syntax for creating a new token is as follows: 
