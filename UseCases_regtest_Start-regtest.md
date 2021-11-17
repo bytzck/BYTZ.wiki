@@ -100,7 +100,7 @@ $ bytz-cli -regtest=1 generate 300
 **Postconditions**:
 
 * A running Regtest node.
-* A chain with 280 blocks.
+* A chain with 300 blocks.
   * Entered PoS phase
   * Moved past the TokenStart block height 
 
