@@ -141,4 +141,5 @@ $ gettokenbalance
 Token creation process is complete. 
 ## Related Use Cases 
 
-[Use Cases - Send Tokens](UseCases_tokens_Send-tokens)
+[Use Cases - Send Tokens](UseCases_tokens_Send-tokens)<br>
+[Use Cases - Create new NFT](UseCases_nft_Create-new-NFT)

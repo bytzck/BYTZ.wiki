@@ -23,6 +23,8 @@
 <br><br>
 [[Send tokens|UseCases_tokens_Send-tokens]]
 <br><br>
+[[Use Cases - Create new NFT|UseCases_nft_Create-new-NFT]]
+<br><br>
 [[Token balance|UseCases_tokens_Token-balance]]
 <br><br>
 [[View token information|UseCases_tokens_View-token-information]]
