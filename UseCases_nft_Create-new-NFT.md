@@ -10,18 +10,30 @@ NFTs have the following characteristics:
 
 ### Create NFT
 
-The syntax for creating a new NFT is as follows: 
+#### The syntax for creating a new NFT is as follows: 
 
-`$ configurenft [NAME] [AMOUNT] [URL] [DOCUMENTHASH] [DATA_BASE64] [DATA_FILENAME] [true|false]` 
+`$ configurenft [NAME] [MINT_AMOUNT] [METADATA_URL] [METADATA_HASH] [DATA] [DATA_FILENAME] [CONFIRM_SEND]` 
 
-In our example we are creating a test NFT with the following attributes
+#### To create the nft using the 'configurenft' command you'll need the following:
+`name`  -The token/NFT Name
+
+`mint_amount` - The fixed mint amount This amount MUST be minted in the token's first and only mint action `metadata_url" The URL of the token's description document (https://yourtickettomusic.com/nft/{id}.json)
+
+`metadata_hash` - Hash of the token description document
+
+`data`  - Base64 encoded data of the file
+
+`data_filename`-  Filename for the base64 encoded data (and the NFT)
+
+`confirm_send` - use `true` to send the configure tx
+
+
+#### In our example we are creating a test NFT with the following attributes
 
 **Name:** John Doe concert tickets - Garden of Eden tour<br>
 **Amount:** 300  <br>
 **URL:** https://yourtickettomusic.com/nft/{id}_attributes.json<br>
 **Data:** ![DOE.png](nft/DOE.png) ([DOE.png](nft/DOE.png))<br>
-
-
 ## Generate the metadata for your NFT
 Create a .json file for your NFT with the following fields (at a minimum) in it
 ```
