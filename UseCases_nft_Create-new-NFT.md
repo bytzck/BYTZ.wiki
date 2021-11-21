@@ -10,22 +10,6 @@ NFTs have the following characteristics:
 
 ### Create NFT
 
-#### The syntax for creating a new NFT is as follows: 
-
-`$ configurenft [NAME] [MINT_AMOUNT] [METADATA_URL] [METADATA_HASH] [DATA] [DATA_FILENAME] [CONFIRM_SEND]` 
-
-#### To create the nft using the 'configurenft' command you'll need the following:
-`name`  -The token/NFT Name
-
-`mint_amount` - The fixed mint amount This amount MUST be minted in the token's first and only mint action `metadata_url" The URL of the token's description document (https://yourtickettomusic.com/nft/{id}.json)
-
-`metadata_hash` - Hash of the token description document
-
-`data`  - Base64 encoded data of the file
-
-`data_filename`-  Filename for the base64 encoded data (and the NFT)
-
-`confirm_send` - use `true` to send the configure tx
 
 
 #### In our example we are creating a test NFT with the following attributes
@@ -136,7 +120,7 @@ $ encodetokenmetadata "{\"atp\":{\"version\":1,\"type\":\"nft\"},\"name\":\"John
 }
 ```
 
-The json file as it is processed for hashing can be retrieved from the hex_data as followed:
+The json file as it is processed for hashing can be retrieved from the hex_data as follows:
 
 ```
 decodetokenmetadata <hex_data>
@@ -153,8 +137,29 @@ iVBORw0KGgoAAAANSUhEUgAAAC0AAAAXCAIAAAAQmVEGAAAAA3NCSVQICAjb4U/gAAADuElEQVRIic1W
 ```
 
 ### Create the NFT
+
+#### The syntax for creating a new NFT is as follows: 
+
+`$ configurenft [NAME] [MINT_AMOUNT] [METADATA_URL] [METADATA_HASH] [DATA] [DATA_FILENAME] [CONFIRM_SEND]` 
+
+#### To create the nft using the 'configurenft' command you'll need the following:
+`name`  -The token/NFT Name
+
+`mint_amount` - The fixed mint amount This amount MUST be minted in the token's first and only mint action
+
+`metadata_url` - The URL of the token's description document (https://yourtickettomusic.com/nft/{id}.json)
+
+`metadata_hash` - Hash of the token description document
+
+`data`  - Base64 encoded data of the file
+
+`data_filename`-  Filename for the base64 encoded data (and the NFT)
+
+`confirm_send` - use `true` to send the configure tx
+
 ```
 $ configurenft "John Doe concert tickets - Garden of Eden tour" 300 "https://yourtickettomusic.com/nft/{id}.json" 40ecb109b69fc5a694c402e991a40601127881e9225536216c3c242e8229b2de "iVBORw0KGgoAAAANSUhEUgAAAC0AAAAXCAIAAAAQmVEGAAAAA3NCSVQICAjb4U/gAAADuElEQVRIic1WTWzbZBh+7LhO1HzN3CyRO9Z0FUGqJ1XpoRM/5VCJvx44TALBDusVJnHggoTEoQd+JNQL4gAHkJg40MN2QJwqAdukVOoqpFWihYMjSGmbos3Lj5P1y2bHbszBduI4jjuEhPoqh/f7vud73+d7/xxmYmICJ0A4V2GCTq3jrntvBYIDzQa4sHnMnHt3+YzQOWuZVNXrJVrIl3/N02YryD4Zzl1+YnYuMSbyXMukysPd23fzK2rVC2aGX/k296wYQqJ5863f1g/giYdXeI6IHBHj4xfE+cXajx/+sbnT81hm7PQby1lJZLv4TGL6UkKaU669/1dRPS4GAcIGbXqccmLy1eWpGe+bmNjckoeEF5wRX38vHR/ky/L/vFd92PbutUJeZoWMMHMxPXmaBYARYeHKqPyRqgMAYvMTz2cdEsZ++dZKpcLHn1kcf0pkAcRmx+dz5dVtPwdza+ebrx70U6sr9tt8PKw2lRt7G9jbULdu1F774vx0EgBis6I0qm6pABPJviTEbLD+4Kel4qYCoFEsRd75/GwKABOVXk6sbve5pEZlRzsaGKrAvNhSa9z84dDReZKVGAAYimclNxhy+XfFBRfKcslRyRQJKM1jGiewTl1pbNM6RgQADJeSotjQkIyliHNKS029A7X0v0ttZFgAEIkwBMXotUWGUtlYz44FTdEazcfggfsP64DdzyTJAxpGoy4NNO97w2xR1QCiAMBzhAC9XcPlnrzypd/8wdXNq9dtviF5AUDbpjsPIsOM7aPD3Gy1vVjPMhIb2DODJDweAHhXCZhm7f6tMLH8I9fqrsN5ELb7esMCAN00O1d5DuimhuM7sT3Smn5L5nph+WN1YL8ckxdxuDPsaa0FAHWddkiKEQ+UIaNDjtoyKcW/lFAeQo44PCyzWtABoKZVXB8kE492aUTPZlxbCq34muW/8GCSp164OOIsWrQoWwBgNIuyUxbcVHraHRSMlJYyjn4o02qAuXAevvpgWCKdOse4cz3pmr6jyHYfWkd//lzXLiRjAKKJhU+y3HflapQ8fflMyoZaunyjf34HzQ8AllUv6brRzwPs5KXzkz7wYf3W12pnZOlr++tvCi9mWQBcJr3wQdoLfnTnYK3v44IB88Pz3Q+vUwvGvdrqUmFL8W5q658W5WpA0xr7yveflft65XGEc/z1NHerrVG9skP38sovedrsL7qD6vW3H80sjs8+lxgTuQjatER3b99dW1GrPrDlHRIhwpyQ/6fhefn/5KTw+AcXzGpXcB727gAAAABJRU5ErkJggg==" "DOE.png" true
+
 {
   "groupID": "bytzreg1zd0pvr2y6ma2fcylzp4v6txu7gqgzy3rwty68sh92k5fj5lj69a3q9hx0nd",
   "transaction": "c811c9c918cfcab8211aeb783476b35de2eba268918cc2556ba1e3968953083e"
